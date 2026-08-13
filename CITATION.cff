@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or framework, please cite the associated paper."
+title: "Constraint-Aware Evaluation of Logical Hallucinations in LLM-Based Decision-Support Systems"
+type: software
+authors:
+  - family-names: Alinejad
+    given-names: Alireza
+version: 6.0.0-alpha8
+date-released: 2026-08-07
+license: MIT

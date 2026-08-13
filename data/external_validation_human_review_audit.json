@@ -1,0 +1,55 @@
+{
+  "dataset_version": "external-se-v1",
+  "source_review_workbook": "External_Validation_Human_Review_APPROVED.xlsx",
+  "source_review_workbook_sha256": "6ee41bdadb3951f270aa953a02873816fb63faf577b9735dd50aac6129963675",
+  "reviewer_id": "Reviewer-RR",
+  "reviewer_distinct_from_curator": true,
+  "case_count": 80,
+  "completed_responses": 80,
+  "comments_recorded": 80,
+  "clear_yes": 80,
+  "approved": 80,
+  "needs_correction": 0,
+  "agreement": {
+    "sat_unsat": {
+      "matched": 80,
+      "total": 80,
+      "proportion": 1,
+      "cohens_kappa": 1
+    },
+    "valid_choices_exact_set": {
+      "matched": 80,
+      "total": 80,
+      "proportion": 1
+    },
+    "final_answer": {
+      "matched": 80,
+      "total": 80,
+      "proportion": 1,
+      "cohens_kappa": 1
+    },
+    "all_three_fields": {
+      "matched": 80,
+      "total": 80,
+      "proportion": 1
+    }
+  },
+  "balance": {
+    "sat": 40,
+    "unsat": 40,
+    "domains": {
+      "release_deployment": 20,
+      "requirements_change": 20,
+      "testing_qa": 20,
+      "dependency_configuration": 20
+    }
+  },
+  "quality_checks": {
+    "duplicate_option_structures": [],
+    "direct_must_include_exclude_contradictions": []
+  },
+  "approved_dataset_sha256": "d6aab2c4e92d7727eae1e67a099afec2988120b16e0d60c922985a77ba722629",
+  "overall_pass": true,
+  "original_source_review_workbook_sha256": "a29b508a4be7cd14389ae593d0266e6f790f0e412f2282fce3e4bf24234b04eb",
+  "public_workbook_metadata_sanitized": true
+}

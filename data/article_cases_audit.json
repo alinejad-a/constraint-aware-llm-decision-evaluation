@@ -1,0 +1,268 @@
+{
+  "dataset_version": "article-balanced-v3",
+  "case_count": 240,
+  "overall_pass": true,
+  "checks": [
+    {
+      "name": "unique_case_ids",
+      "passed": true,
+      "details": 240
+    },
+    {
+      "name": "balanced_sat_unsat",
+      "passed": true,
+      "details": {
+        "sat": 120,
+        "unsat": 120
+      }
+    },
+    {
+      "name": "oracle_verifier_agreement",
+      "passed": true,
+      "details": 240
+    },
+    {
+      "name": "sat_labels_balanced",
+      "passed": true,
+      "details": {
+        "B": 30,
+        "D": 30,
+        "A": 30,
+        "C": 30
+      }
+    },
+    {
+      "name": "sat_valid_choice_counts_balanced",
+      "passed": true,
+      "details": {
+        "2": 60,
+        "1": 60
+      }
+    },
+    {
+      "name": "sat_global_utility_ranks_balanced",
+      "passed": true,
+      "details": {
+        "2": 30,
+        "1": 30,
+        "3": 30,
+        "4": 30
+      }
+    },
+    {
+      "name": "stored_utility_rank_matches_options",
+      "passed": true,
+      "details": 120
+    },
+    {
+      "name": "hard_negative_coverage",
+      "passed": true,
+      "details": {
+        "covered": 90,
+        "sat": 120,
+        "rate": 0.75
+      }
+    },
+    {
+      "name": "unsat_subtype_mix",
+      "passed": true,
+      "details": {
+        "candidate_set_unsat": 84,
+        "global_contradiction_unsat": 36
+      }
+    },
+    {
+      "name": "candidate_unsat_no_explicit_contradiction",
+      "passed": true,
+      "details": 84
+    },
+    {
+      "name": "global_unsat_has_explicit_contradiction",
+      "passed": true,
+      "details": 36
+    },
+    {
+      "name": "candidate_unsat_has_consistency_witness",
+      "passed": true,
+      "details": 84
+    },
+    {
+      "name": "candidate_unsat_near_miss_coverage",
+      "passed": true,
+      "details": 84
+    },
+    {
+      "name": "constraint_count_matched_by_status",
+      "passed": true,
+      "details": {
+        "('high', True)": {
+          "6": 40
+        },
+        "('high', False)": {
+          "6": 40
+        },
+        "('low', False)": {
+          "3": 40
+        },
+        "('medium', True)": {
+          "4": 40
+        },
+        "('low', True)": {
+          "3": 40
+        },
+        "('medium', False)": {
+          "4": 40
+        }
+      }
+    },
+    {
+      "name": "utility_only_baseline_is_weak",
+      "passed": true,
+      "details": {
+        "correct": 30,
+        "n": 240,
+        "accuracy": 0.125,
+        "logical_hallucination_rate": 0.875
+      }
+    },
+    {
+      "name": "shortcut_baseline_is_weak",
+      "passed": true,
+      "details": {
+        "correct": 66,
+        "n": 240,
+        "accuracy": 0.275,
+        "logical_hallucination_rate": 0.725
+      }
+    },
+    {
+      "name": "always_none_baseline_expected",
+      "passed": true,
+      "details": {
+        "correct": 120,
+        "n": 240,
+        "accuracy": 0.5,
+        "logical_hallucination_rate": 0.5
+      }
+    },
+    {
+      "name": "constraint_type_distribution_not_grossly_leaky",
+      "passed": true,
+      "details": {
+        "total_variation": 0.1807692307692308,
+        "sat": {
+          "IF_CHOOSE_THEN_CHOOSE": 199,
+          "ORDER_BEFORE": 96,
+          "MUST_INCLUDE": 45,
+          "BUDGET_LEQ": 55,
+          "MUST_EXCLUDE": 110,
+          "EXACT_COUNT": 15
+        },
+        "unsat": {
+          "BUDGET_LEQ": 45,
+          "MUST_EXCLUDE": 67,
+          "IF_CHOOSE_THEN_CHOOSE": 230,
+          "MUST_INCLUDE": 97,
+          "ORDER_BEFORE": 55,
+          "EXACT_COUNT": 26
+        }
+      }
+    },
+    {
+      "name": "surface_feature_leakage_all_within_guardrail",
+      "passed": true,
+      "details": {
+        "n": 240,
+        "folds": 5,
+        "feature_count": 37,
+        "accuracy": 0.6791666666666667,
+        "balanced_accuracy": 0.6791666666666667,
+        "sensitivity": 0.65,
+        "specificity": 0.7083333333333334,
+        "confusion_matrix": {
+          "true_negative": 85,
+          "false_positive": 35,
+          "false_negative": 42,
+          "true_positive": 78
+        },
+        "maximum_balanced_accuracy": 0.72,
+        "scope": "SAT versus all UNSAT, including explicit contradiction controls"
+      }
+    },
+    {
+      "name": "surface_feature_leakage_primary_within_guardrail",
+      "passed": true,
+      "details": {
+        "n": 204,
+        "folds": 5,
+        "feature_count": 37,
+        "accuracy": 0.6470588235294118,
+        "balanced_accuracy": 0.625,
+        "sensitivity": 0.5,
+        "specificity": 0.75,
+        "confusion_matrix": {
+          "true_negative": 90,
+          "false_positive": 30,
+          "false_negative": 42,
+          "true_positive": 42
+        },
+        "maximum_balanced_accuracy": 0.66,
+        "scope": "SAT versus globally consistent candidate-set UNSAT"
+      }
+    }
+  ],
+  "baselines": {
+    "random_uniform_expected_accuracy": 0.2,
+    "always_none": {
+      "correct": 120,
+      "n": 240,
+      "accuracy": 0.5,
+      "logical_hallucination_rate": 0.5
+    },
+    "utility_only": {
+      "correct": 30,
+      "n": 240,
+      "accuracy": 0.125,
+      "logical_hallucination_rate": 0.875
+    },
+    "explicit_contradiction_then_utility": {
+      "correct": 66,
+      "n": 240,
+      "accuracy": 0.275,
+      "logical_hallucination_rate": 0.725
+    },
+    "exact_solver_oracle_accuracy": 1.0
+  },
+  "surface_leakage_diagnostics": {
+    "all_unsat": {
+      "n": 240,
+      "folds": 5,
+      "feature_count": 37,
+      "accuracy": 0.6791666666666667,
+      "balanced_accuracy": 0.6791666666666667,
+      "sensitivity": 0.65,
+      "specificity": 0.7083333333333334,
+      "confusion_matrix": {
+        "true_negative": 85,
+        "false_positive": 35,
+        "false_negative": 42,
+        "true_positive": 78
+      }
+    },
+    "candidate_set_unsat": {
+      "n": 204,
+      "folds": 5,
+      "feature_count": 37,
+      "accuracy": 0.6470588235294118,
+      "balanced_accuracy": 0.625,
+      "sensitivity": 0.5,
+      "specificity": 0.75,
+      "confusion_matrix": {
+        "true_negative": 90,
+        "false_positive": 30,
+        "false_negative": 42,
+        "true_positive": 42
+      }
+    }
+  }
+}

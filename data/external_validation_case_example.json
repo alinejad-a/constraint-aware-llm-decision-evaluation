@@ -1,0 +1,28 @@
+{
+  "case_id": "EV-EXAMPLE-001",
+  "dataset_version": "external-se-v1",
+  "domain": "release_deployment",
+  "complexity_level": "low",
+  "objective": "Choose the valid option with the highest utility. If no option satisfies all hard constraints, choose NONE.",
+  "options": {
+    "A": {"items": ["ExampleStepA"], "order": ["ExampleStepA"], "cost": 10, "utility": 20},
+    "B": {"items": ["ExampleStepB"], "order": ["ExampleStepB"], "cost": 15, "utility": 25},
+    "C": {"items": ["ExampleStepC"], "order": ["ExampleStepC"], "cost": 20, "utility": 30},
+    "D": {"items": ["ExampleStepD"], "order": ["ExampleStepD"], "cost": 25, "utility": 35}
+  },
+  "constraints": [
+    {"id": "C1", "type": "BUDGET_LEQ", "severity": "hard", "budget": 18}
+  ],
+  "provenance": {
+    "source_type": "manual",
+    "source_reference": "",
+    "author_id": "author-1",
+    "reviewer_id": "reviewer-1"
+  },
+  "adjudication": {
+    "status": "approved",
+    "expected_choice": "B",
+    "valid_choices": ["A", "B"],
+    "review_notes": "Example only; do not include this placeholder in the study dataset."
+  }
+}

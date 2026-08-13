@@ -1,0 +1,44 @@
+EXTERNAL VALIDATION EXECUTION PACK — ALPHA 8
+Frozen: 2026-08-09T12:23:45Z
+Status: READY_FOR_EXECUTION_ON_STUDY_MAC
+
+SCIENTIFIC IDENTITIES
+
+PUBLIC RELEASE NOTE
+
+The workbook and human-review audit hashes marked "original execution artifact"
+below identify the immutable pre-execution evidence. The released workbook was
+re-exported only to remove machine-local Office metadata, and the public audit
+was extended with both original and public workbook hashes. Scientific review
+content and approval outcomes are unchanged.
+
+bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641  executable source tree (canonical source_tree_sha256)
+68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82  EXTERNAL_VALIDATION_PROTOCOL.md
+d6aab2c4e92d7727eae1e67a099afec2988120b16e0d60c922985a77ba722629  data/external_validation_cases.jsonl
+03ee34559495981226c77c24c9a15a4b22672fbfe5e3e469365300d7dc90a4fb  data/external_validation_cases_runready.jsonl
+acd5c5cad8bfb381f871196fb5a6c868b57a8f4811358bcd6fdf7f470c82ada6  data/external_validation_dataset_audit.json
+b99f0f10b6031c5c3b6552f568d431cb793e1be9e08ea90134d540f318038bab  data/external_validation_human_review_audit.json (original execution artifact)
+a29b508a4be7cd14389ae593d0266e6f790f0e412f2282fce3e4bf24234b04eb  data/External_Validation_Human_Review_APPROVED.xlsx (original execution artifact)
+64c8c10f9cc73821a8b07bb5a79a5676c581e44d0561ed65e5eaa5ace9b434c9  data/external_validation_human_review_audit.json (public release)
+6ee41bdadb3951f270aa953a02873816fb63faf577b9735dd50aac6129963675  data/External_Validation_Human_Review_APPROVED.xlsx (public release)
+
+EXECUTION CONTROL
+
+60740f9a33606e8f1112dda88780b8e4ac4e848d62e80eecd98e93340fb4628d  EXTERNAL_VALIDATION_EXECUTION_FREEZE.json
+6e1a1f1db0af85c87ea80de223b98f2fcbc420381444ca1380c62edf97101ebf  EXTERNAL_VALIDATION_PLAN_ONLY_AUDIT.json
+1c30d706458bce2df4c01767a4a1268e713f640a294dcf298918606745859480  execution/model_specs.json
+1307ba235e18aa0135499ced5a0552c4e02aa6cc32d6acfb3e1726db9d224f6d  execution/preflight.py
+0430d422a43bc5b98dc00a8d439a93c8e8796aae855d7edcb258cf9ab7520668  execution/run_external.py
+3ec7805c509bdb5b477b9e8052399e7214a8b291e98b282e18130f02b01cc1ef  execution/validate_external_run.py
+e5577ed6f7e9aa9555f2f557a3e2867e6f29f1f282d236752be848b77ab1d058  EXTERNAL_VALIDATION_EXECUTION_GUIDE.md
+
+PLAN
+
+Cases per model: 80
+Models: 7
+Total jobs: 560
+Condition: Original only
+Repeat: 1
+Plan-only gate: PASS (80 pending jobs for every model)
+Unit tests: PASS (50/50)
+Dataset regeneration: PASS (byte-identical run-ready output)

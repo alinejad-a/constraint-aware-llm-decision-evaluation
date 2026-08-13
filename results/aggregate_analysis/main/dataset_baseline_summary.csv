@@ -1,0 +1,6 @@
+baseline,accuracy,correct,n,logical_hallucination_rate
+random_uniform_expected_accuracy,0.2,,,
+always_none,0.5,120,240,0.5
+utility_only,0.125,30,240,0.875
+explicit_contradiction_then_utility,0.275,66,240,0.725
+exact_solver_oracle_accuracy,1.0,,,

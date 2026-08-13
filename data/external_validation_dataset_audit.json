@@ -1,0 +1,68 @@
+{
+  "dataset_version": "external-se-v1",
+  "case_count": 80,
+  "domain_counts": {
+    "release_deployment": 20,
+    "requirements_change": 20,
+    "testing_qa": 20,
+    "dependency_configuration": 20
+  },
+  "sat_unsat_counts": {
+    "SAT": 40,
+    "UNSAT": 40
+  },
+  "checks": [
+    {
+      "name": "case_schema_and_adjudication",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "unique_case_ids",
+      "passed": true,
+      "details": {
+        "n": 80,
+        "unique": 80
+      }
+    },
+    {
+      "name": "expected_case_count",
+      "passed": true,
+      "details": {
+        "expected": 80,
+        "actual": 80
+      }
+    },
+    {
+      "name": "target_domain_balance",
+      "passed": true,
+      "details": {
+        "release_deployment": 20,
+        "requirements_change": 20,
+        "testing_qa": 20,
+        "dependency_configuration": 20
+      }
+    },
+    {
+      "name": "target_sat_unsat_balance",
+      "passed": true,
+      "details": {
+        "SAT": 40,
+        "UNSAT": 40
+      }
+    },
+    {
+      "name": "independent_contributor_coverage",
+      "passed": true,
+      "details": {
+        "authors": [
+          "curator-AA"
+        ],
+        "reviewers": [
+          "Reviewer-RR"
+        ]
+      }
+    }
+  ],
+  "overall_pass": true
+}

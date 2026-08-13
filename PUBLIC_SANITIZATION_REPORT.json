@@ -1,0 +1,99 @@
+{
+  "report": "Alpha 8 public repository sanitization and completeness report",
+  "generated_utc": "2026-08-13T12:08:38.271693+00:00",
+  "version": "6.0.0-alpha8",
+  "overall_pass": true,
+  "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+  "transformations": {
+    "hosted_model_outputs": {
+      "rows_sanitized": 2900,
+      "removed_fields": [
+        "api_meta.openai_headers.openai-organization",
+        "api_meta.openai_headers.openai-project",
+        "api_meta.openai_headers.x-request-id",
+        "api_meta.request_id",
+        "api_meta.response_id"
+      ],
+      "scientific_fields_changed": false,
+      "files": [
+        {
+          "file": "results/main/gpt56_sol_alpha8_main.jsonl",
+          "rows": 2640,
+          "original_private_sha256": "46ecb73b2e95523a54fddf9c65234c98ae6857b80356b57e4b794b9e88390191",
+          "public_sha256": "e2f904541867904616d857ae3716684248015826d26cdb06ccdd81a0bef1f05f"
+        },
+        {
+          "file": "results/repeatability/gpt56_sol_alpha8_repeat3.jsonl",
+          "rows": 180,
+          "original_private_sha256": "2c6689556a5f90e6edf92a8f6bf3a2f0ab829f9767fe34792d2853ef4031b09a",
+          "public_sha256": "acef92d68cc1e4c7490ec50d743bfc68a353e2df9efa1235d667d3f58b88f5ee"
+        },
+        {
+          "file": "results/external_validation/gpt56_sol_alpha8_external.jsonl",
+          "rows": 80,
+          "original_private_sha256": "f59fad4c99eec2f7b481ce003da0775e7a33068fbc6364445f6b1f5ee2dabeef",
+          "public_sha256": "d374cb77c9071a1570d203960e5860816c2886f04d8034dbac50e5b94d1a55f3"
+        }
+      ]
+    },
+    "filesystem_paths": {
+      "action": "Replaced machine-local absolute paths with repository-relative paths in validation, environment, and freeze records.",
+      "scientific_fields_changed": false
+    },
+    "review_workbook": {
+      "file": "data/External_Validation_Human_Review_APPROVED.xlsx",
+      "original_private_sha256": "a29b508a4be7cd14389ae593d0266e6f790f0e412f2282fce3e4bf24234b04eb",
+      "public_sha256": "6ee41bdadb3951f270aa953a02873816fb63faf577b9735dd50aac6129963675",
+      "verified_workbook_state_sha256": "75de0bffe6605a660ea4913cdfb938d6ebacea158bc27326e8abac46ce4c232b",
+      "sheets": {
+        "Instructions": "A1:B13",
+        "Case Details": "A1:J81",
+        "Reviewer Responses": "A1:J81",
+        "Constraint Legend": "A1:C7"
+      },
+      "cell_and_formula_state_unchanged": true,
+      "formula_errors": 0
+    },
+    "study_freeze": {
+      "original_private_sha256": "54a28a321e1060b5245964851436c6311058a44b0225c0d5291fc4e16db9e490",
+      "public_path_sanitized_sha256": "343afd1db2c834739946c62f9ff4592a072796afc348992ed3f7294c7c2b6bfd",
+      "scientific_fields_changed": false
+    }
+  },
+  "analysis_rebuild": {
+    "main_rows": 18480,
+    "repeatability_rows": 1260,
+    "external_rows": 560,
+    "model_count": 7,
+    "aggregate_directories_rebuilt": [
+      "results/aggregate_analysis/main",
+      "results/aggregate_analysis/repeatability",
+      "results/aggregate_analysis/external_case_level",
+      "results/aggregate_analysis/external_clustered",
+      "results/aggregate_analysis/surface_baselines"
+    ],
+    "per_model_intermediate_directories_excluded": true,
+    "empty_intermediate_csv_files_excluded": 70,
+    "article_tables_changed_after_rebuild": false
+  },
+  "preserved_identities": {
+    "controlled_dataset_file_sha256": "beef50a9ba5565c3010b8a3f34403a39e4e6c5bee4406b2a824d179f4e18d8df",
+    "external_canonical_dataset_sha256": "d6aab2c4e92d7727eae1e67a099afec2988120b16e0d60c922985a77ba722629",
+    "external_runready_dataset_sha256": "03ee34559495981226c77c24c9a15a4b22672fbfe5e3e469365300d7dc90a4fb",
+    "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+    "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82"
+  },
+  "security_checks": {
+    "machine_local_paths": 0,
+    "openai_organization_project_request_response_identifiers": 0,
+    "api_keys_tokens_or_private_keys": 0,
+    "explicit_assistant_authorship_markers": 0
+  },
+  "excluded": [
+    ".git metadata",
+    "SQLite databases and WAL/SHM files",
+    "Python caches",
+    "machine-local temporary files",
+    "per-model intermediate analysis directories"
+  ]
+}

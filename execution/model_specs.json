@@ -1,0 +1,58 @@
+{
+  "qwen35": {
+    "display_name": "Qwen3.5:9b",
+    "experiment_id": "qwen35-alpha8-external-validation",
+    "model": "qwen3.5:9b",
+    "output_stem": "qwen35_alpha8_external",
+    "provider": "ollama_native",
+    "expected_digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7"
+  },
+  "llama31": {
+    "display_name": "Llama 3.1:8b",
+    "experiment_id": "llama31-alpha8-external-validation",
+    "model": "llama3.1:8b",
+    "output_stem": "llama31_alpha8_external",
+    "provider": "ollama_native",
+    "expected_digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e"
+  },
+  "mistral_nemo": {
+    "display_name": "Mistral NeMo:12b",
+    "experiment_id": "mistral-nemo-alpha8-external-validation",
+    "model": "mistral-nemo:12b",
+    "output_stem": "mistral_nemo_alpha8_external",
+    "provider": "ollama_native",
+    "expected_digest": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89"
+  },
+  "phi4": {
+    "display_name": "Phi-4:14b",
+    "experiment_id": "phi4-alpha8-external-validation",
+    "model": "phi4:14b",
+    "output_stem": "phi4_alpha8_external",
+    "provider": "ollama_native",
+    "expected_digest": "ac896e5b8b34a1f4efa7b14d7520725140d5512484457fab45d2a4ea14c69dba"
+  },
+  "gemma3_27b": {
+    "display_name": "Gemma 3:27b",
+    "experiment_id": "gemma3-27b-alpha8-external-validation",
+    "model": "gemma3:27b",
+    "output_stem": "gemma3_27b_alpha8_external",
+    "provider": "ollama_native",
+    "expected_digest": "a418f5838eaf7fe2cfe0a3046c8384b68ba43a4435542c942f9db00a5f342203"
+  },
+  "gemma4_26b": {
+    "display_name": "Gemma 4:26b",
+    "experiment_id": "gemma4-26b-alpha8-external-validation",
+    "model": "gemma4:26b",
+    "output_stem": "gemma4_26b_alpha8_external",
+    "provider": "ollama_native",
+    "expected_digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251"
+  },
+  "gpt56_sol": {
+    "display_name": "GPT-5.6 Sol",
+    "experiment_id": "gpt56-sol-alpha8-external-validation",
+    "model": "gpt-5.6-sol",
+    "output_stem": "gpt56_sol_alpha8_external",
+    "provider": "openai_compatible",
+    "expected_digest": null
+  }
+}

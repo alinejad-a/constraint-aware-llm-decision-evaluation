@@ -1,0 +1,59 @@
+{
+  "captured_utc": "2026-08-07T19:43:24.725384+00:00",
+  "code_version": "6.0.0-alpha8",
+  "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+  "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+  "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "dependency_versions": {
+    "openai": "2.53.0",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.1",
+    "scipy": "1.18.0",
+    "jsonschema": "4.26.0"
+  },
+  "hardware": {
+    "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "arm",
+    "unified_memory_bytes": 38654705664,
+    "unified_memory_gib": 36.0,
+    "chip": "Apple M4 Max",
+    "hardware_model": "Mac16,5"
+  },
+  "ollama_version": {
+    "version": "0.32.5"
+  },
+  "requested_models": [
+    "qwen3.5:9b"
+  ],
+  "matched_models": [
+    {
+      "name": "qwen3.5:9b",
+      "model": "qwen3.5:9b",
+      "modified_at": "2026-08-07T12:04:44.065367885+02:00",
+      "size": 6594474711,
+      "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "9.7B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 4096
+      },
+      "capabilities": [
+        "vision",
+        "completion",
+        "tools",
+        "thinking"
+      ]
+    }
+  ],
+  "missing_models": []
+}

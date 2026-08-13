@@ -1,0 +1,8 @@
+model,n_repeated_prompt_families,visible_choice_repeatability_pct,semantic_choice_repeatability_pct
+gemma3:27b,60,100.0,100.0
+gemma4:26b,60,98.33,98.33
+gpt-5.6-sol,60,100.0,100.0
+llama3.1:8b,60,100.0,100.0
+mistral-nemo:12b,60,100.0,100.0
+phi4:14b,60,100.0,100.0
+qwen3.5:9b,60,100.0,100.0

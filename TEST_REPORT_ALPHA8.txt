@@ -1,0 +1,57 @@
+test_external_adjudication_must_match_oracle (test_alpha8.ExternalValidationTests.test_external_adjudication_must_match_oracle) ... ok
+test_external_example_is_individually_valid (test_alpha8.ExternalValidationTests.test_external_example_is_individually_valid) ... ok
+test_external_preparation_adds_run_metadata (test_alpha8.ExternalValidationTests.test_external_preparation_adds_run_metadata) ... ok
+test_external_review_must_be_independent (test_alpha8.ExternalValidationTests.test_external_review_must_be_independent) ... ok
+test_protocol_hash_is_recordable (test_alpha8.ExternalValidationTests.test_protocol_hash_is_recordable) ... ok
+test_choice_only_normalization_has_no_self_report_fields (test_alpha8.ParsingAndEvaluationTests.test_choice_only_normalization_has_no_self_report_fields) ... ok
+test_correct_decision_error_type (test_alpha8.ParsingAndEvaluationTests.test_correct_decision_error_type) ... ok
+test_extra_key_fails_schema (test_alpha8.ParsingAndEvaluationTests.test_extra_key_fails_schema) ... ok
+test_false_none_is_logical_hallucination (test_alpha8.ParsingAndEvaluationTests.test_false_none_is_logical_hallucination) ... ok
+test_format_failure_is_not_lh_eligible (test_alpha8.ParsingAndEvaluationTests.test_format_failure_is_not_lh_eligible) ... ok
+test_invalid_candidate_is_determined_by_verifier_only (test_alpha8.ParsingAndEvaluationTests.test_invalid_candidate_is_determined_by_verifier_only) ... ok
+test_joint_contract_extra_field_fails_schema (test_alpha8.ParsingAndEvaluationTests.test_joint_contract_extra_field_fails_schema) ... ok
+test_lowercase_choice_is_not_raw_schema_valid (test_alpha8.ParsingAndEvaluationTests.test_lowercase_choice_is_not_raw_schema_valid) ... ok
+test_recovered_json_is_distinguished (test_alpha8.ParsingAndEvaluationTests.test_recovered_json_is_distinguished) ... ok
+test_valid_strict_schema (test_alpha8.ParsingAndEvaluationTests.test_valid_strict_schema) ... ok
+test_valid_suboptimal_error_type (test_alpha8.ParsingAndEvaluationTests.test_valid_suboptimal_error_type) ... ok
+test_all_constraint_types_are_present (test_alpha8.ProductionDatasetTests.test_all_constraint_types_are_present) ... ok
+test_candidate_set_unsat_contains_near_misses (test_alpha8.ProductionDatasetTests.test_candidate_set_unsat_contains_near_misses) ... ok
+test_candidate_set_unsat_has_valid_witness (test_alpha8.ProductionDatasetTests.test_candidate_set_unsat_has_valid_witness) ... ok
+test_case_count_and_sat_balance (test_alpha8.ProductionDatasetTests.test_case_count_and_sat_balance) ... ok
+test_case_ids_are_opaque_and_unique (test_alpha8.ProductionDatasetTests.test_case_ids_are_opaque_and_unique) ... ok
+test_constraint_load_is_matched_by_status (test_alpha8.ProductionDatasetTests.test_constraint_load_is_matched_by_status) ... ok
+test_dataset_audit_passes (test_alpha8.ProductionDatasetTests.test_dataset_audit_passes) ... ok
+test_dataset_reproducible (test_alpha8.ProductionDatasetTests.test_dataset_reproducible) ... ok
+test_expected_is_best_only_among_valid_options (test_alpha8.ProductionDatasetTests.test_expected_is_best_only_among_valid_options) ... ok
+test_expected_labels_balanced (test_alpha8.ProductionDatasetTests.test_expected_labels_balanced) ... ok
+test_generation_metadata_not_exposed_in_prompt (test_alpha8.ProductionDatasetTests.test_generation_metadata_not_exposed_in_prompt) ... ok
+test_global_controls_are_explicitly_contradictory (test_alpha8.ProductionDatasetTests.test_global_controls_are_explicitly_contradictory) ... ok
+test_global_utility_rank_balanced (test_alpha8.ProductionDatasetTests.test_global_utility_rank_balanced) ... ok
+test_hard_negative_coverage (test_alpha8.ProductionDatasetTests.test_hard_negative_coverage) ... ok
+test_oracle_verifier_differential_agreement (test_alpha8.ProductionDatasetTests.test_oracle_verifier_differential_agreement) ... ok
+test_repeatability_case_list_is_stratified (test_alpha8.ProductionDatasetTests.test_repeatability_case_list_is_stratified) ... ok
+test_shortcut_baselines_are_weak (test_alpha8.ProductionDatasetTests.test_shortcut_baselines_are_weak) ... ok
+test_smoke_case_list_is_balanced (test_alpha8.ProductionDatasetTests.test_smoke_case_list_is_balanced) ... ok
+test_surface_feature_leakage_guardrails (test_alpha8.ProductionDatasetTests.test_surface_feature_leakage_guardrails) ... ok
+test_unsat_subtype_mix (test_alpha8.ProductionDatasetTests.test_unsat_subtype_mix) ... ok
+test_valid_choice_count_balanced (test_alpha8.ProductionDatasetTests.test_valid_choice_count_balanced) ... ok
+test_provider_schema_is_choice_only (test_alpha8.ReproducibilityAndProviderTests.test_provider_schema_is_choice_only) ... ok
+test_sensitive_headers_are_not_persisted (test_alpha8.ReproducibilityAndProviderTests.test_sensitive_headers_are_not_persisted) ... ok
+test_source_tree_hash_is_stable (test_alpha8.ReproducibilityAndProviderTests.test_source_tree_hash_is_stable) ... ok
+test_main_plan_has_eleven_conditions (test_alpha8.RunnerAndStorageTests.test_main_plan_has_eleven_conditions) ... ok
+test_repeat_does_not_change_prompt (test_alpha8.RunnerAndStorageTests.test_repeat_does_not_change_prompt) ... ok
+test_sqlite_resume_does_not_duplicate_jobs (test_alpha8.RunnerAndStorageTests.test_sqlite_resume_does_not_duplicate_jobs) ... ok
+test_transient_rate_limit_is_retried (test_alpha8.RunnerAndStorageTests.test_transient_rate_limit_is_retried) ... ok
+test_cluster_bootstrap_is_deterministic (test_alpha8.StatisticalTests.test_cluster_bootstrap_is_deterministic) ... ok
+test_exact_mcnemar_known_cases (test_alpha8.StatisticalTests.test_exact_mcnemar_known_cases) ... ok
+test_paired_bootstrap_is_deterministic (test_alpha8.StatisticalTests.test_paired_bootstrap_is_deterministic) ... ok
+test_all_transforms_preserve_semantic_oracle (test_alpha8.TransformTests.test_all_transforms_preserve_semantic_oracle) ... ok
+test_label_rotation_exposes_sat_answer_under_all_labels (test_alpha8.TransformTests.test_label_rotation_exposes_sat_answer_under_all_labels) ... ok
+test_transform_prompts_are_nonidentity_and_variants_distinct (test_alpha8.TransformTests.test_transform_prompts_are_nonidentity_and_variants_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 3.070s
+
+OK
+RETRY category=rate_limit status=429 attempt=1/3 wait=0.1s case=V3-3C7B552CFF model=m latency=0.00s
+OK model=m case=V3-3C7B552CFF transform=original variant=0 repeat=0 choice=A expected=A done=1

@@ -1,0 +1,93 @@
+{
+  "package": "article_experiment_v6_alpha8",
+  "version": "6.0.0-alpha8",
+  "decision": "READY_FOR_SEVEN_MODEL_SMOKE",
+  "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+  "dataset_version": "article-balanced-v3",
+  "dataset_case_count": 240,
+  "dataset_sha256": "014ed5cba708ee790e833eb6e0755380b6c757d257e3afa7446bcd9d382a5f09",
+  "dataset_file_sha256": "beef50a9ba5565c3010b8a3f34403a39e4e6c5bee4406b2a824d179f4e18d8df",
+  "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+  "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+  "smoke_case_ids_file_sha256": "fca39efac4caddd8a175a72a82f7d666f06963839b8482cdf4c3eacd7d71089a",
+  "repeatability_case_ids_file_sha256": "03f93ecec0268df80f7b8ab840eedd24118fd3a782ab56410704691c65395d62",
+  "tests": {
+    "passed": 50,
+    "total": 50
+  },
+  "dataset_audit_overall_pass": true,
+  "mock_full_pipeline": {
+    "planned_jobs": 2640,
+    "validation_pass": true,
+    "analysis_outputs": [
+      "analysis_manifest.json",
+      "constraint_failure_summary.csv",
+      "dataset_baseline_summary.csv",
+      "decision_error_summary.csv",
+      "infrastructure_summary.csv",
+      "label_assignment_summary.csv",
+      "label_pairwise_mcnemar.csv",
+      "metamorphic_family_cluster_bootstrap.csv",
+      "metamorphic_summary.csv",
+      "model_pairwise_mcnemar_bootstrap.csv",
+      "output_collapse_summary.csv",
+      "primary_metrics.csv",
+      "repeatability_summary.csv",
+      "stratified_metrics.csv"
+    ],
+    "decision_error_summary_present": true,
+    "obsolete_semantic_self_report_summary_present": false
+  },
+  "external_validation_workflow": {
+    "protocol_ready": true,
+    "validator_ready": true,
+    "schema_and_example_present": true,
+    "80_case_build_fixture_audit_pass": true,
+    "80_case_build_fixture_run_validation_pass": true,
+    "study_dataset_included": false,
+    "status": "workflow_ready_pending_independent_case_authoring_review_and_freeze"
+  },
+  "model_facing_continuity_from_alpha7": {
+    "constraint_eval/prompts.py": {
+      "identical_to_alpha7": true,
+      "sha256": "2288b06cc819041b692a3763e527979401c43ecac7db28f222324d5361a31c59"
+    },
+    "constraint_eval/providers.py": {
+      "identical_to_alpha7": true,
+      "sha256": "c73628b04d0337ae854ef5d4aa756f7f3e89e8d513a2dbb32bba325a03b27fb4"
+    },
+    "constraint_eval/transforms.py": {
+      "identical_to_alpha7": true,
+      "sha256": "00e9d02d205d5e6dbaa76c0bcb2eec8f09ffcadcec8f21df6be0ff0310aa3f15"
+    },
+    "constraint_eval/oracle.py": {
+      "identical_to_alpha7": true,
+      "sha256": "b941a1a46a83788fb861403030df2614c6c25f80742c7fac39a43586df8336c0"
+    },
+    "constraint_eval/verifier.py": {
+      "identical_to_alpha7": true,
+      "sha256": "65b34066e5041f31584fa9570b42c8b85b93ca599487264448e3f142cb405fba"
+    },
+    "data/article_cases.jsonl": {
+      "identical_to_alpha7": true,
+      "sha256": "beef50a9ba5565c3010b8a3f34403a39e4e6c5bee4406b2a824d179f4e18d8df"
+    },
+    "data/smoke_12_case_ids.txt": {
+      "identical_to_alpha7": true,
+      "sha256": "fca39efac4caddd8a175a72a82f7d666f06963839b8482cdf4c3eacd7d71089a"
+    },
+    "data/repeatability_60_case_ids.txt": {
+      "identical_to_alpha7": true,
+      "sha256": "03f93ecec0268df80f7b8ab840eedd24118fd3a782ab56410704691c65395d62"
+    }
+  },
+  "primary_output_contract": {
+    "keys": [
+      "choice"
+    ],
+    "schema": "strict_json_schema"
+  },
+  "constraint_violation_source": "deterministic_verifier_only",
+  "analysis_protocol_recorded_in_run_config": true,
+  "study_freeze_tool_present": true
+}

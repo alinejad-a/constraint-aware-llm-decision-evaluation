@@ -1,0 +1,8 @@
+model,model_id,n_original_cases,correct_count,correct_pct,false_none_count,false_none_pct,invalid_candidate_count,invalid_candidate_pct,valid_but_suboptimal_count,valid_but_suboptimal_pct,format_failure_count,format_failure_pct
+GPT-5.6 Sol,gpt-5.6-sol,240,240,100.0,0,0.0,0,0.0,0,0.0,0,0.0
+Gemma 4 26B,gemma4:26b,240,200,83.33,10,4.17,22,9.17,8,3.33,0,0.0
+Phi-4 14B,phi4:14b,240,154,64.17,38,15.83,31,12.92,17,7.08,0,0.0
+Qwen3.5 9B,qwen3.5:9b,240,147,61.25,25,10.42,58,24.17,10,4.17,0,0.0
+Gemma 3 27B,gemma3:27b,240,123,51.25,26,10.83,85,35.42,6,2.5,0,0.0
+Mistral Nemo 12B,mistral-nemo:12b,240,116,48.33,64,26.67,56,23.33,4,1.67,0,0.0
+Llama 3.1 8B,llama3.1:8b,240,49,20.42,2,0.83,183,76.25,6,2.5,0,0.0

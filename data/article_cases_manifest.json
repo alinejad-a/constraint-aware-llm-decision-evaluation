@@ -1,0 +1,67 @@
+{
+  "dataset_version": "article-balanced-v3",
+  "seed": 42,
+  "per_stratum": 10,
+  "case_count": 240,
+  "sha256": "014ed5cba708ee790e833eb6e0755380b6c757d257e3afa7446bcd9d382a5f09",
+  "constraint_type_counts": {
+    "BUDGET_LEQ": 100,
+    "MUST_INCLUDE": 142,
+    "MUST_EXCLUDE": 177,
+    "EXACT_COUNT": 41,
+    "IF_CHOOSE_THEN_CHOOSE": 429,
+    "ORDER_BEFORE": 151
+  },
+  "sat_expected_label_counts": {
+    "B": 30,
+    "D": 30,
+    "A": 30,
+    "C": 30
+  },
+  "sat_valid_choice_count_distribution": {
+    "2": 60,
+    "1": 60
+  },
+  "sat_global_utility_rank_distribution": {
+    "2": 30,
+    "1": 30,
+    "3": 30,
+    "4": 30
+  },
+  "unsat_subtype_distribution": {
+    "candidate_set_unsat": 84,
+    "global_contradiction_unsat": 36
+  },
+  "label_assignment_design": "counterbalanced-with-label-rotation",
+  "utility_rank_design": "rank-1/2/3/4 balanced across SAT cases",
+  "case_id_design": "opaque-hash-identifiers-with-shuffled-row-order",
+  "canonical_option_ids": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+  ],
+  "audit_overall_pass": true,
+  "baseline_metrics": {
+    "random_uniform_expected_accuracy": 0.2,
+    "always_none": {
+      "correct": 120,
+      "n": 240,
+      "accuracy": 0.5,
+      "logical_hallucination_rate": 0.5
+    },
+    "utility_only": {
+      "correct": 30,
+      "n": 240,
+      "accuracy": 0.125,
+      "logical_hallucination_rate": 0.875
+    },
+    "explicit_contradiction_then_utility": {
+      "correct": 66,
+      "n": 240,
+      "accuracy": 0.275,
+      "logical_hallucination_rate": 0.725
+    },
+    "exact_solver_oracle_accuracy": 1.0
+  }
+}

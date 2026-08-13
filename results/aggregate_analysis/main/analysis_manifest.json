@@ -1,0 +1,55 @@
+{
+  "analysis": "Main aggregate analysis",
+  "inputs": [
+    {
+      "file": "gemma3_27b_alpha8_main.jsonl",
+      "sha256": "3427d53dfc00250f4a5f3cbd2f8627dea0c0d9ecb1a5f411c8e04b76619f4803"
+    },
+    {
+      "file": "gemma4_26b_alpha8_main.jsonl",
+      "sha256": "d8c56ca29546639d1677957359879dd82835c65d64d0d2c40fb9d88776184bd9"
+    },
+    {
+      "file": "gpt56_sol_alpha8_main.jsonl",
+      "sha256": "e2f904541867904616d857ae3716684248015826d26cdb06ccdd81a0bef1f05f"
+    },
+    {
+      "file": "llama31_alpha8_main.jsonl",
+      "sha256": "c45e5977e1d090c17dafef5ad7a03ee39243a1f7266edee933dda1fe668976ba"
+    },
+    {
+      "file": "mistral_nemo_alpha8_main.jsonl",
+      "sha256": "ef34c0605e2596ed5dc5ac66b6f4918b20d49d90105363d4e49fffb8aa275f16"
+    },
+    {
+      "file": "phi4_alpha8_main.jsonl",
+      "sha256": "c01f2eee7ef7c5fbe18d330b61e6d0cd2a27f509e32f8763aea971375bf47f16"
+    },
+    {
+      "file": "qwen35_alpha8_main.jsonl",
+      "sha256": "090eb7da7f60f7198117a1418f4ff78e3f1a0af86101f138d41be9004fa45b16"
+    }
+  ],
+  "row_count": 18480,
+  "status_counts": {
+    "succeeded": 18480
+  },
+  "analysis_protocol": "ANALYSIS_PROTOCOL.md",
+  "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+  "source_analysis_manifest_sha256": "2b976d91c1efcff01d8267dddf423bcb68f9c1552620b9eacd9dca7ae43589e1",
+  "files": [
+    "constraint_failure_summary.csv",
+    "dataset_baseline_summary.csv",
+    "decision_error_summary.csv",
+    "infrastructure_summary.csv",
+    "label_assignment_summary.csv",
+    "label_pairwise_mcnemar.csv",
+    "metamorphic_family_cluster_bootstrap.csv",
+    "metamorphic_summary.csv",
+    "model_pairwise_mcnemar_bootstrap.csv",
+    "output_collapse_summary.csv",
+    "primary_metrics.csv",
+    "repeatability_summary.csv",
+    "stratified_metrics.csv"
+  ]
+}

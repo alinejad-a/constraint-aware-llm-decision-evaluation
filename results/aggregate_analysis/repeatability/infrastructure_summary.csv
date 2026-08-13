@@ -1,0 +1,8 @@
+provider,model,planned_jobs,succeeded,failed_terminal,pending_retry_running,total_retry_events,total_stale_resets
+ollama_native,gemma3:27b,180,180,0,0,0,0
+ollama_native,gemma4:26b,180,180,0,0,0,0
+ollama_native,llama3.1:8b,180,180,0,0,0,0
+ollama_native,mistral-nemo:12b,180,180,0,0,0,0
+ollama_native,phi4:14b,180,180,0,0,0,0
+ollama_native,qwen3.5:9b,180,180,0,0,0,0
+openai_compatible,gpt-5.6-sol,180,180,0,0,0,0

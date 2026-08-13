@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-08-07T18:08:00.227537+00:00",
+  "code_version": "6.0.0-alpha8",
+  "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+  "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+  "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+  "python_executable": ".venv/bin/python",
+  "python_version": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "dependency_versions": {
+    "openai": "2.53.0",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.1",
+    "scipy": "1.18.0",
+    "jsonschema": "4.26.0"
+  },
+  "pip_freeze_file": "results/environment/pip_freeze.txt"
+}

@@ -1,0 +1,8 @@
+[project]
+name = "constraint-aware-llm-eval"
+version = "6.0.0a8"
+description = "Reproducible constraint-aware evaluation for LLM-based decision-support systems"
+requires-python = ">=3.10"
+
+[tool.unittest]
+start-directory = "tests"

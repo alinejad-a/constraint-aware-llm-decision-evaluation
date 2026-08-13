@@ -1,0 +1,55 @@
+{
+  "analysis": "Repeatability aggregate analysis",
+  "inputs": [
+    {
+      "file": "gemma3_27b_alpha8_repeat3.jsonl",
+      "sha256": "f412ba85fd1a32f6731c700dfe9981b4674cc980642b9b1d1392b24669386064"
+    },
+    {
+      "file": "gemma4_26b_alpha8_repeat3.jsonl",
+      "sha256": "df5ba64452f9361d6aafd0f208d91cb0b89aa6d714522483e4c007427c23b0cd"
+    },
+    {
+      "file": "gpt56_sol_alpha8_repeat3.jsonl",
+      "sha256": "acef92d68cc1e4c7490ec50d743bfc68a353e2df9efa1235d667d3f58b88f5ee"
+    },
+    {
+      "file": "llama31_alpha8_repeat3.jsonl",
+      "sha256": "fa74cdbb226e69e568eb30e5075d69a035d46ab8a214f56c236fa2509d9a78c8"
+    },
+    {
+      "file": "mistral_nemo_alpha8_repeat3.jsonl",
+      "sha256": "b57b1ad644a01dfaa266f8635b646bb7f425187f1ff37101d78f85f7bf2f145b"
+    },
+    {
+      "file": "phi4_alpha8_repeat3.jsonl",
+      "sha256": "f60df46624f7dbbef9f7b4c0ea2cc1a7f6b8735e5c03aeefe3df0fe54c20cbbb"
+    },
+    {
+      "file": "qwen35_alpha8_repeat3.jsonl",
+      "sha256": "118c9bff4db9c23f8bc5371ea05bce0310d4a032f79729fb2ddbefcb9c7b4a74"
+    }
+  ],
+  "row_count": 1260,
+  "status_counts": {
+    "succeeded": 1260
+  },
+  "analysis_protocol": "ANALYSIS_PROTOCOL.md",
+  "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+  "source_analysis_manifest_sha256": "95bec69db05b2fe37933183d0325764d6555def0d1749c769eb15ffe1d728eea",
+  "files": [
+    "constraint_failure_summary.csv",
+    "dataset_baseline_summary.csv",
+    "decision_error_summary.csv",
+    "infrastructure_summary.csv",
+    "label_assignment_summary.csv",
+    "label_pairwise_mcnemar.csv",
+    "metamorphic_family_cluster_bootstrap.csv",
+    "metamorphic_summary.csv",
+    "model_pairwise_mcnemar_bootstrap.csv",
+    "output_collapse_summary.csv",
+    "primary_metrics.csv",
+    "repeatability_summary.csv",
+    "stratified_metrics.csv"
+  ]
+}

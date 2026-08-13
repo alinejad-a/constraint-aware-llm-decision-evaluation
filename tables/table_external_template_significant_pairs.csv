@@ -1,0 +1,10 @@
+metric,model_1,model_2,difference_pp_model1_minus_model2,template_cluster_ci95_low_pp,template_cluster_ci95_high_pp,holm_adjusted_cluster_sign_flip_p,n_template_clusters
+accuracy,Gemma 3 27B,GPT-5.6 Sol,-73.75,-88.75,-58.75,0.041015625,10
+accuracy,GPT-5.6 Sol,Llama 3.1 8B,75.0,61.25,87.5,0.041015625,10
+accuracy,GPT-5.6 Sol,Mistral Nemo 12B,52.5,33.75,73.75,0.041015625,10
+accuracy,GPT-5.6 Sol,Qwen3.5 9B,68.75,55.0,82.5,0.041015625,10
+lh,Gemma 3 27B,Gemma 4 26B,36.25,23.75,48.75,0.041015625,10
+lh,Gemma 3 27B,GPT-5.6 Sol,72.5,58.75,86.25,0.041015625,10
+lh,GPT-5.6 Sol,Llama 3.1 8B,-76.25,-87.5,-63.75,0.041015625,10
+lh,GPT-5.6 Sol,Mistral Nemo 12B,-52.5,-73.75,-32.5,0.041015625,10
+lh,GPT-5.6 Sol,Qwen3.5 9B,-65.0,-78.75,-51.25,0.041015625,10

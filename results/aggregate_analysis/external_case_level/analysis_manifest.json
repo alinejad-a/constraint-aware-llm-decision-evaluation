@@ -1,0 +1,55 @@
+{
+  "analysis": "External case-level aggregate analysis",
+  "inputs": [
+    {
+      "file": "gemma3_27b_alpha8_external.jsonl",
+      "sha256": "f778d5e4511633156f758770bfc636fb6ccec78b88098614a126f65423dcafb5"
+    },
+    {
+      "file": "gemma4_26b_alpha8_external.jsonl",
+      "sha256": "7847ea09b5f7eeff66fd9f7260c30dea095aa32808127784f0505c4be6ac087d"
+    },
+    {
+      "file": "gpt56_sol_alpha8_external.jsonl",
+      "sha256": "d374cb77c9071a1570d203960e5860816c2886f04d8034dbac50e5b94d1a55f3"
+    },
+    {
+      "file": "llama31_alpha8_external.jsonl",
+      "sha256": "0ff56892c4a34b0e285e415e03b5e8b55b6bb56719f3da08198bdff58d3c6a95"
+    },
+    {
+      "file": "mistral_nemo_alpha8_external.jsonl",
+      "sha256": "6ad9e11cdb425f4ff018e9c4a762e3b53bef718d0da6c6cfbaf0d35cb26bea57"
+    },
+    {
+      "file": "phi4_alpha8_external.jsonl",
+      "sha256": "3ebe0dd3419cc7fe1cd15743562b2e23a55c508633243647063df772be9e9db6"
+    },
+    {
+      "file": "qwen35_alpha8_external.jsonl",
+      "sha256": "4dc533a8933e2f63b8035ff5ce712b19ed4acb58e9111bab35d371dd50ffda7c"
+    }
+  ],
+  "row_count": 560,
+  "status_counts": {
+    "succeeded": 560
+  },
+  "analysis_protocol": "EXTERNAL_VALIDATION_PROTOCOL.md",
+  "analysis_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+  "source_analysis_manifest_sha256": "4ab1ac9e39bebb18001adf882dba5a73854060974b7a0476bf146259d1600645",
+  "files": [
+    "constraint_failure_summary.csv",
+    "dataset_baseline_summary.csv",
+    "decision_error_summary.csv",
+    "infrastructure_summary.csv",
+    "label_assignment_summary.csv",
+    "label_pairwise_mcnemar.csv",
+    "metamorphic_family_cluster_bootstrap.csv",
+    "metamorphic_summary.csv",
+    "model_pairwise_mcnemar_bootstrap.csv",
+    "output_collapse_summary.csv",
+    "primary_metrics.csv",
+    "repeatability_summary.csv",
+    "stratified_metrics.csv"
+  ]
+}

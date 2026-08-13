@@ -1,0 +1,37 @@
+{
+  "analysis": "Prompt-visible shallow leakage and decision baselines",
+  "dataset": {
+    "file": "article_cases.jsonl",
+    "sha256": "beef50a9ba5565c3010b8a3f34403a39e4e6c5bee4406b2a824d179f4e18d8df",
+    "n": 240
+  },
+  "repeated_cv": {
+    "folds": 5,
+    "repeats": 20,
+    "seed": 20260813
+  },
+  "models": [
+    "logistic_l2",
+    "random_forest_shallow"
+  ],
+  "feature_sets": {
+    "global_37": "Exact global scalar design of the frozen leakage audit",
+    "decision_61": "Global 37 plus six label-specific option summaries for each of A/B/C/D"
+  },
+  "prohibited_features": [
+    "oracle fields",
+    "generation metadata",
+    "case identifiers",
+    "candidate validity",
+    "verifier outputs"
+  ],
+  "interpretation": "These are diagnostic baselines, not exact constraint solvers. Repeated-CV ranges describe fold-assignment sensitivity and are not confidence intervals over newly sampled cases.",
+  "files": [
+    "surface_binary_repeated_cv_raw.csv",
+    "surface_binary_repeated_cv_summary.csv",
+    "surface_decision_repeated_cv_raw.csv",
+    "surface_decision_repeated_cv_summary.csv",
+    "surface_decision_domain_holdout.csv",
+    "surface_feature_dictionary.csv"
+  ]
+}

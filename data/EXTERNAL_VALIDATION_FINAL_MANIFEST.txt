@@ -1,0 +1,47 @@
+EXTERNAL VALIDATION - FINAL APPROVED PUBLIC ARTIFACT SET
+Generated: 2026-08-13
+Dataset version: external-se-v1
+
+AUTHORITATIVE FILES
+
+1. External_Validation_Human_Review_APPROVED.xlsx
+   Independent reviewer workbook; 80/80 responses complete and approved.
+
+2. external_validation_cases.jsonl
+   Professor-reviewed and adjudicated 80-case canonical dataset.
+
+3. external_validation_cases_runready.jsonl
+   Official Alpha 8 normalized dataset used for model execution.
+
+4. external_validation_dataset_audit.json
+   Oracle, verifier, schema, and balance audit.
+
+5. external_validation_human_review_audit.json
+   Independent human-review agreement and approval audit.
+
+PUBLIC-RELEASE NOTE
+
+The review workbook was re-exported to remove machine-local Office metadata.
+All four worksheets, used ranges, cell values, and formulas were verified unchanged.
+Original private workbook SHA-256: a29b508a4be7cd14389ae593d0266e6f790f0e412f2282fce3e4bf24234b04eb
+
+SHA-256
+
+6ee41bdadb3951f270aa953a02873816fb63faf577b9735dd50aac6129963675  External_Validation_Human_Review_APPROVED.xlsx
+d6aab2c4e92d7727eae1e67a099afec2988120b16e0d60c922985a77ba722629  external_validation_cases.jsonl
+03ee34559495981226c77c24c9a15a4b22672fbfe5e3e469365300d7dc90a4fb  external_validation_cases_runready.jsonl
+acd5c5cad8bfb381f871196fb5a6c868b57a8f4811358bcd6fdf7f470c82ada6  external_validation_dataset_audit.json
+64c8c10f9cc73821a8b07bb5a79a5676c581e44d0561ed65e5eaa5ace9b434c9  external_validation_human_review_audit.json
+
+FINAL GATE SUMMARY
+
+- Cases: 80
+- Domains: 20 each across four domains
+- Balance: 40 SAT / 40 UNSAT
+- Human agreement: 100% on SAT/UNSAT, valid-choice set, and final answer
+- Cohen's Kappa: 1.00
+- Duplicate option structures: 0
+- Direct MUST_INCLUDE/MUST_EXCLUDE contradictions: 0
+- Official validator overall_pass: true
+
+The model-execution file is external_validation_cases_runready.jsonl.

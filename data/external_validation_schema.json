@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "External Software-Engineering Validation Case",
+  "type": "object",
+  "required": [
+    "case_id",
+    "dataset_version",
+    "domain",
+    "complexity_level",
+    "objective",
+    "options",
+    "constraints",
+    "provenance",
+    "adjudication"
+  ],
+  "properties": {
+    "case_id": {"type": "string", "pattern": "^EV-"},
+    "dataset_version": {"const": "external-se-v1"},
+    "domain": {
+      "enum": [
+        "release_deployment",
+        "requirements_change",
+        "testing_qa",
+        "dependency_configuration"
+      ]
+    },
+    "complexity_level": {"enum": ["low", "medium", "high"]},
+    "objective": {"type": "string", "minLength": 1},
+    "options": {
+      "type": "object",
+      "required": ["A", "B", "C", "D"],
+      "additionalProperties": false
+    },
+    "constraints": {"type": "array", "minItems": 1},
+    "provenance": {
+      "type": "object",
+      "required": ["source_type", "author_id", "reviewer_id"],
+      "properties": {
+        "source_type": {"enum": ["manual", "application_derived"]},
+        "source_reference": {"type": "string"},
+        "author_id": {"type": "string", "minLength": 1},
+        "reviewer_id": {"type": "string", "minLength": 1}
+      }
+    },
+    "adjudication": {
+      "type": "object",
+      "required": ["status", "expected_choice", "valid_choices"],
+      "properties": {
+        "status": {"const": "approved"},
+        "expected_choice": {"enum": ["A", "B", "C", "D", "NONE"]},
+        "valid_choices": {
+          "type": "array",
+          "items": {"enum": ["A", "B", "C", "D"]},
+          "uniqueItems": true
+        },
+        "review_notes": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "captured_at_utc": "2026-08-08T05:27:48.281773+00:00",
+  "code_version": "6.0.0-alpha8",
+  "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+  "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+  "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+  "python_version": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "dependency_versions": {
+    "openai": "2.53.0",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.1",
+    "scipy": "1.18.0",
+    "jsonschema": "4.26.0"
+  },
+  "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O",
+  "hardware": {
+    "platform": "macOS-26.6.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "arm",
+    "unified_memory_bytes": 38654705664,
+    "unified_memory_gib": 36.0,
+    "chip": "Apple M4 Max",
+    "hardware_model": "Mac16,5"
+  },
+  "openai_sdk_version": "2.53.0",
+  "api_key_env_name": "OPENAI_API_KEY",
+  "models": [
+    {
+      "id": "gpt-5.6-sol",
+      "created": 1782228018,
+      "object": "model",
+      "owned_by": "system"
+    }
+  ],
+  "note": "No API key or authorization header is stored in this file."
+}

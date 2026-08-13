@@ -1,0 +1,8 @@
+model,choice_A_count,choice_B_count,choice_C_count,choice_D_count,choice_NONE_count,dominant_choice,dominant_choice_pct,normalized_choice_entropy
+gemma3:27b,63,46,15,13,103,NONE,42.92,0.8462
+gemma4:26b,39,29,28,27,117,NONE,48.75,0.8682
+gpt-5.6-sol,30,30,30,30,120,NONE,50.0,0.8614
+llama3.1:8b,89,58,14,61,18,A,37.08,0.8818
+mistral-nemo:12b,3,49,0,35,153,NONE,63.75,0.5884
+phi4:14b,32,38,9,14,147,NONE,61.25,0.7143
+qwen3.5:9b,47,47,0,21,125,NONE,52.08,0.7403

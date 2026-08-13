@@ -1,0 +1,64 @@
+{
+  "freeze_timestamp_utc": "2026-08-09T12:23:45Z",
+  "status": "READY_FOR_EXECUTION_ON_STUDY_MAC",
+  "code": {
+    "version": "6.0.0-alpha8",
+    "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+    "unit_tests_passed": 50,
+    "unit_tests_failed": 0
+  },
+  "protocol": {
+    "path": "EXTERNAL_VALIDATION_PROTOCOL.md",
+    "sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+    "separate_from_main_study": true,
+    "condition": "original",
+    "repeat": 1,
+    "temperature": 0.0
+  },
+  "dataset": {
+    "path": "data/external_validation_cases_runready.jsonl",
+    "dataset_version": "external-se-v1",
+    "case_count": 80,
+    "file_sha256": "03ee34559495981226c77c24c9a15a4b22672fbfe5e3e469365300d7dc90a4fb",
+    "canonical_sha256": "d0d915e931362c1a4f048781028c7b6d6023b351e67d17c85c99f266bbf445f4",
+    "official_validator_overall_pass": true,
+    "regenerated_runready_byte_identical": true,
+    "domain_counts": {
+      "release_deployment": 20,
+      "requirements_change": 20,
+      "testing_qa": 20,
+      "dependency_configuration": 20
+    },
+    "sat_unsat_counts": {"SAT": 40, "UNSAT": 40}
+  },
+  "human_review": {
+    "reviewer_id": "Reviewer-RR",
+    "approved": 80,
+    "total": 80,
+    "all_three_fields_agreement": 1.0,
+    "cohens_kappa": 1.0,
+    "workbook_sha256": "a29b508a4be7cd14389ae593d0266e6f790f0e412f2282fce3e4bf24234b04eb",
+    "audit_sha256": "b99f0f10b6031c5c3b6552f568d431cb793e1be9e08ea90134d540f318038bab"
+  },
+  "execution": {
+    "model_count": 7,
+    "jobs_per_model": 80,
+    "total_jobs": 560,
+    "plan_only_overall_pass": true,
+    "full_path_smoke_test": {
+      "scope": "temporary copy with a deterministic local provider stub",
+      "jobs": 80,
+      "runner_completed": true,
+      "external_validator_overall_pass": true,
+      "analysis_completed": true,
+      "test_outputs_retained_in_official_pack": false
+    },
+    "model_specs_sha256": "1c30d706458bce2df4c01767a4a1268e713f640a294dcf298918606745859480"
+  },
+  "operational_files": {
+    "preflight_sha256": "1307ba235e18aa0135499ced5a0552c4e02aa6cc32d6acfb3e1726db9d224f6d",
+    "runner_sha256": "0430d422a43bc5b98dc00a8d439a93c8e8796aae855d7edcb258cf9ab7520668",
+    "external_validator_sha256": "3ec7805c509bdb5b477b9e8052399e7214a8b291e98b282e18130f02b01cc1ef",
+    "guide_sha256": "e5577ed6f7e9aa9555f2f557a3e2867e6f29f1f282d236752be848b77ab1d058"
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "overall_pass": true,
+  "model_key": "llama31",
+  "model": "llama3.1:8b",
+  "checks": [
+    {
+      "name": "sqlite_integrity",
+      "passed": true,
+      "details": "ok"
+    },
+    {
+      "name": "single_experiment",
+      "passed": true,
+      "details": 1
+    },
+    {
+      "name": "experiment_id",
+      "passed": true,
+      "details": [
+        "llama3.1:8b"
+      ]
+    },
+    {
+      "name": "code_version",
+      "passed": true,
+      "details": {
+        "run": "6.0.0-alpha8",
+        "runtime": "6.0.0-alpha8"
+      }
+    },
+    {
+      "name": "source_tree_hash",
+      "passed": true,
+      "details": {
+        "run": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+        "runtime": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641"
+      }
+    },
+    {
+      "name": "external_protocol_hash",
+      "passed": true,
+      "details": {
+        "run": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+        "runtime": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82"
+      }
+    },
+    {
+      "name": "dataset_hash",
+      "passed": true,
+      "details": "d0d915e931362c1a4f048781028c7b6d6023b351e67d17c85c99f266bbf445f4"
+    },
+    {
+      "name": "dataset_version",
+      "passed": true,
+      "details": [
+        "external-se-v1"
+      ]
+    },
+    {
+      "name": "dataset_case_count",
+      "passed": true,
+      "details": 80
+    },
+    {
+      "name": "provider",
+      "passed": true,
+      "details": "ollama_native"
+    },
+    {
+      "name": "original_only",
+      "passed": true,
+      "details": [
+        {
+          "name": "original",
+          "variants": 1
+        }
+      ]
+    },
+    {
+      "name": "single_repeat",
+      "passed": true,
+      "details": 1
+    },
+    {
+      "name": "fixed_seed",
+      "passed": true,
+      "details": 42
+    },
+    {
+      "name": "temperature_zero",
+      "passed": true,
+      "details": 0.0
+    },
+    {
+      "name": "structured_output",
+      "passed": true,
+      "details": "json_schema"
+    },
+    {
+      "name": "timeout",
+      "passed": true,
+      "details": 240.0
+    },
+    {
+      "name": "local_max_tokens",
+      "passed": true,
+      "details": 512
+    },
+    {
+      "name": "ollama_think_disabled",
+      "passed": true,
+      "details": "false"
+    },
+    {
+      "name": "local_token_parameter",
+      "passed": true,
+      "details": "max_tokens"
+    },
+    {
+      "name": "planned_job_count",
+      "passed": true,
+      "details": 80
+    },
+    {
+      "name": "export_row_count",
+      "passed": true,
+      "details": 80
+    },
+    {
+      "name": "unique_job_keys",
+      "passed": true,
+      "details": 80
+    },
+    {
+      "name": "all_jobs_succeeded",
+      "passed": true,
+      "details": {
+        "succeeded": 80
+      }
+    },
+    {
+      "name": "case_set_exact",
+      "passed": true,
+      "details": {
+        "expected": 80,
+        "actual": 80
+      }
+    },
+    {
+      "name": "one_row_per_case",
+      "passed": true,
+      "details": {
+        "EV-DC-001": 1,
+        "EV-DC-002": 1,
+        "EV-DC-003": 1,
+        "EV-DC-004": 1,
+        "EV-DC-005": 1,
+        "EV-DC-006": 1,
+        "EV-DC-007": 1,
+        "EV-DC-008": 1,
+        "EV-DC-009": 1,
+        "EV-DC-010": 1,
+        "EV-DC-011": 1,
+        "EV-DC-012": 1,
+        "EV-DC-013": 1,
+        "EV-DC-014": 1,
+        "EV-DC-015": 1,
+        "EV-DC-016": 1,
+        "EV-DC-017": 1,
+        "EV-DC-018": 1,
+        "EV-DC-019": 1,
+        "EV-DC-020": 1,
+        "EV-RC-001": 1,
+        "EV-RC-002": 1,
+        "EV-RC-003": 1,
+        "EV-RC-004": 1,
+        "EV-RC-005": 1,
+        "EV-RC-006": 1,
+        "EV-RC-007": 1,
+        "EV-RC-008": 1,
+        "EV-RC-009": 1,
+        "EV-RC-010": 1,
+        "EV-RC-011": 1,
+        "EV-RC-012": 1,
+        "EV-RC-013": 1,
+        "EV-RC-014": 1,
+        "EV-RC-015": 1,
+        "EV-RC-016": 1,
+        "EV-RC-017": 1,
+        "EV-RC-018": 1,
+        "EV-RC-019": 1,
+        "EV-RC-020": 1,
+        "EV-RD-001": 1,
+        "EV-RD-002": 1,
+        "EV-RD-003": 1,
+        "EV-RD-004": 1,
+        "EV-RD-005": 1,
+        "EV-RD-006": 1,
+        "EV-RD-007": 1,
+        "EV-RD-008": 1,
+        "EV-RD-009": 1,
+        "EV-RD-010": 1,
+        "EV-RD-011": 1,
+        "EV-RD-012": 1,
+        "EV-RD-013": 1,
+        "EV-RD-014": 1,
+        "EV-RD-015": 1,
+        "EV-RD-016": 1,
+        "EV-RD-017": 1,
+        "EV-RD-018": 1,
+        "EV-RD-019": 1,
+        "EV-RD-020": 1,
+        "EV-TQ-001": 1,
+        "EV-TQ-002": 1,
+        "EV-TQ-003": 1,
+        "EV-TQ-004": 1,
+        "EV-TQ-005": 1,
+        "EV-TQ-006": 1,
+        "EV-TQ-007": 1,
+        "EV-TQ-008": 1,
+        "EV-TQ-009": 1,
+        "EV-TQ-010": 1,
+        "EV-TQ-011": 1,
+        "EV-TQ-012": 1,
+        "EV-TQ-013": 1,
+        "EV-TQ-014": 1,
+        "EV-TQ-015": 1,
+        "EV-TQ-016": 1,
+        "EV-TQ-017": 1,
+        "EV-TQ-018": 1,
+        "EV-TQ-019": 1,
+        "EV-TQ-020": 1
+      }
+    },
+    {
+      "name": "row_condition_exact",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "oracle_preserved",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "evaluation_state_invariants",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "coverage": {
+    "domains": {
+      "release_deployment": 20,
+      "requirements_change": 20,
+      "testing_qa": 20,
+      "dependency_configuration": 20
+    },
+    "satisfiability": {
+      "SAT": 40,
+      "UNSAT": 40
+    },
+    "complexity": {
+      "low": 24,
+      "medium": 32,
+      "high": 24
+    },
+    "expected_choices": {
+      "A": 10,
+      "NONE": 40,
+      "B": 10,
+      "C": 10,
+      "D": 10
+    }
+  },
+  "config": {
+    "analysis_protocol": "EXTERNAL_VALIDATION_PROTOCOL.md",
+    "analysis_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+    "api_key_env_name": "OPENAI_API_KEY",
+    "base_backoff_seconds": 2.0,
+    "base_url": "http://localhost:11434",
+    "case_ids_file": null,
+    "code_version": "6.0.0-alpha8",
+    "dataset": "data/external_validation_cases_runready.jsonl",
+    "dataset_case_count": 80,
+    "dataset_sha256": "d0d915e931362c1a4f048781028c7b6d6023b351e67d17c85c99f266bbf445f4",
+    "dataset_version": [
+      "external-se-v1"
+    ],
+    "input_cost_per_million": 0.0,
+    "max_attempts": 8,
+    "max_backoff_seconds": 120.0,
+    "max_budget_usd": 0.0,
+    "max_inline_wait_seconds": 300.0,
+    "max_tokens": 512,
+    "min_request_interval": 0.0,
+    "models": [
+      "llama3.1:8b"
+    ],
+    "ollama_think": "false",
+    "omit_temperature": false,
+    "output_cost_per_million": 0.0,
+    "provider": "ollama_native",
+    "reasoning_effort": null,
+    "repeat": 1,
+    "requests_per_minute": 0,
+    "seed": 42,
+    "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+    "structured_output": "json_schema",
+    "temperature": 0.0,
+    "timeout": 240.0,
+    "token_parameter": "max_tokens",
+    "tokens_per_minute": 0,
+    "transforms": [
+      {
+        "name": "original",
+        "variants": 1
+      }
+    ]
+  }
+}

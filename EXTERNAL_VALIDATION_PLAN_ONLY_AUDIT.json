@@ -1,0 +1,75 @@
+{
+  "generated_utc": "2026-08-09T12:23:45Z",
+  "code_version": "6.0.0-alpha8",
+  "dataset_version": "external-se-v1",
+  "condition": "original",
+  "repeat": 1,
+  "case_count_per_model": 80,
+  "model_count": 7,
+  "total_planned_jobs": 560,
+  "models": [
+    {
+      "model_key": "qwen35",
+      "model": "qwen3.5:9b",
+      "experiment_id": "qwen35-alpha8-external-validation",
+      "planned_jobs": 80,
+      "status_counts": {"pending": 80},
+      "overall_pass": true
+    },
+    {
+      "model_key": "llama31",
+      "model": "llama3.1:8b",
+      "experiment_id": "llama31-alpha8-external-validation",
+      "planned_jobs": 80,
+      "status_counts": {"pending": 80},
+      "overall_pass": true
+    },
+    {
+      "model_key": "mistral_nemo",
+      "model": "mistral-nemo:12b",
+      "experiment_id": "mistral-nemo-alpha8-external-validation",
+      "planned_jobs": 80,
+      "status_counts": {"pending": 80},
+      "overall_pass": true
+    },
+    {
+      "model_key": "phi4",
+      "model": "phi4:14b",
+      "experiment_id": "phi4-alpha8-external-validation",
+      "planned_jobs": 80,
+      "status_counts": {"pending": 80},
+      "overall_pass": true
+    },
+    {
+      "model_key": "gemma3_27b",
+      "model": "gemma3:27b",
+      "experiment_id": "gemma3-27b-alpha8-external-validation",
+      "planned_jobs": 80,
+      "status_counts": {"pending": 80},
+      "overall_pass": true
+    },
+    {
+      "model_key": "gemma4_26b",
+      "model": "gemma4:26b",
+      "experiment_id": "gemma4-26b-alpha8-external-validation",
+      "planned_jobs": 80,
+      "status_counts": {"pending": 80},
+      "overall_pass": true
+    },
+    {
+      "model_key": "gpt56_sol",
+      "model": "gpt-5.6-sol",
+      "experiment_id": "gpt56-sol-alpha8-external-validation",
+      "planned_jobs": 80,
+      "status_counts": {"pending": 80},
+      "overall_pass": true
+    }
+  ],
+  "checks": {
+    "all_models_have_exactly_80_jobs": true,
+    "all_jobs_are_original_only": true,
+    "all_runs_have_repeat_one": true,
+    "all_plan_databases_were_temporary": true
+  },
+  "overall_pass": true
+}

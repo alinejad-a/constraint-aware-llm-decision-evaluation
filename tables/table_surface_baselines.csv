@@ -1,0 +1,6 @@
+baseline,prompt_visible_feature_count_binary,binary_sat_unsat_balanced_accuracy_mean_pct,binary_sat_unsat_balanced_accuracy_min_pct,binary_sat_unsat_balanced_accuracy_max_pct,five_way_decision_accuracy_mean_pct,five_way_decision_accuracy_min_pct,five_way_decision_accuracy_max_pct,five_way_logical_hallucination_mean_pct
+logistic_l2,37,68.75,67.083,72.083,40.25,36.667,44.583,54.313
+random_forest_shallow,37,64.042,57.5,68.75,38.917,35.0,44.167,56.0
+always_none,NA,NA,NA,NA,50.0,NA,NA,50.0
+utility_only,NA,NA,NA,NA,12.5,NA,NA,87.5
+explicit_contradiction_then_utility,NA,NA,NA,NA,27.5,NA,NA,72.5

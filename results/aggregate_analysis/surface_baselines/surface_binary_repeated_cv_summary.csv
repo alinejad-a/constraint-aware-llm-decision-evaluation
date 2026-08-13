@@ -1,0 +1,5 @@
+scope,task,model,n,repeats,folds_per_repeat,accuracy_mean_pct,accuracy_min_pct,accuracy_max_pct,accuracy_sd_pp,balanced_accuracy_mean_pct,balanced_accuracy_min_pct,balanced_accuracy_max_pct,balanced_accuracy_sd_pp
+all_sat_vs_unsat,binary_sat_unsat,logistic_l2,240,20,5,68.75,67.083,72.083,1.345,68.75,67.083,72.083,1.345
+all_sat_vs_unsat,binary_sat_unsat,random_forest_shallow,240,20,5,64.042,57.5,68.75,2.663,64.042,57.5,68.75,2.663
+sat_vs_candidate_set_unsat,binary_sat_unsat,logistic_l2,204,20,5,61.887,58.333,64.706,1.508,61.899,58.155,64.821,1.631
+sat_vs_candidate_set_unsat,binary_sat_unsat,random_forest_shallow,204,20,5,57.132,50.0,62.255,2.887,55.33,48.036,60.417,3.001

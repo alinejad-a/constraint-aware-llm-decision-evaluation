@@ -1,0 +1,433 @@
+{
+  "freeze_timestamp_utc": "2026-08-07T19:32:05.824413+00:00",
+  "code_version": "6.0.0-alpha8",
+  "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+  "dataset": {
+    "path": "data/article_cases.jsonl",
+    "case_count": 240,
+    "canonical_sha256": "014ed5cba708ee790e833eb6e0755380b6c757d257e3afa7446bcd9d382a5f09",
+    "file_sha256": "beef50a9ba5565c3010b8a3f34403a39e4e6c5bee4406b2a824d179f4e18d8df"
+  },
+  "analysis_protocol": {
+    "path": "ANALYSIS_PROTOCOL.md",
+    "sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809"
+  },
+  "external_validation_protocol": {
+    "path": "EXTERNAL_VALIDATION_PROTOCOL.md",
+    "sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82"
+  },
+  "fixed_subsets": {
+    "smoke_12_case_ids_sha256": "fca39efac4caddd8a175a72a82f7d666f06963839b8482cdf4c3eacd7d71089a",
+    "repeatability_60_case_ids_sha256": "03f93ecec0268df80f7b8ab840eedd24118fd3a782ab56410704691c65395d62"
+  },
+  "model_environments": [
+    {
+      "path": "results/smoke/qwen35_alpha8_environment.json",
+      "sha256": "4138878654da40e0c5f0b800fb542f588b87bff97114fd2a4ae4705b8712af5f",
+      "metadata": {
+        "captured_utc": "2026-08-07T18:09:18.507660+00:00",
+        "code_version": "6.0.0-alpha8",
+        "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+        "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+        "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "dependency_versions": {
+          "openai": "2.53.0",
+          "numpy": "2.5.1",
+          "pandas": "3.0.5",
+          "matplotlib": "3.11.1",
+          "scipy": "1.18.0",
+          "jsonschema": "4.26.0"
+        },
+        "hardware": {
+          "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+          "machine": "arm64",
+          "processor": "arm",
+          "unified_memory_bytes": 38654705664,
+          "unified_memory_gib": 36.0,
+          "chip": "Apple M4 Max",
+          "hardware_model": "Mac16,5"
+        },
+        "ollama_version": {
+          "version": "0.32.5"
+        },
+        "requested_models": [
+          "qwen3.5:9b"
+        ],
+        "matched_models": [
+          {
+            "name": "qwen3.5:9b",
+            "model": "qwen3.5:9b",
+            "modified_at": "2026-08-07T12:04:44.065367885+02:00",
+            "size": 6594474711,
+            "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen35",
+              "families": [
+                "qwen35"
+              ],
+              "parameter_size": "9.7B",
+              "quantization_level": "Q4_K_M",
+              "context_length": 262144,
+              "embedding_length": 4096
+            },
+            "capabilities": [
+              "vision",
+              "completion",
+              "tools",
+              "thinking"
+            ]
+          }
+        ],
+        "missing_models": []
+      }
+    },
+    {
+      "path": "results/smoke/llama31_alpha8_environment.json",
+      "sha256": "50b85c41143e75c859cf6ccf9dac86b6748b7d21ba23762541adb595551b6584",
+      "metadata": {
+        "captured_utc": "2026-08-07T18:27:31.628498+00:00",
+        "code_version": "6.0.0-alpha8",
+        "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+        "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+        "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "dependency_versions": {
+          "openai": "2.53.0",
+          "numpy": "2.5.1",
+          "pandas": "3.0.5",
+          "matplotlib": "3.11.1",
+          "scipy": "1.18.0",
+          "jsonschema": "4.26.0"
+        },
+        "hardware": {
+          "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+          "machine": "arm64",
+          "processor": "arm",
+          "unified_memory_bytes": 38654705664,
+          "unified_memory_gib": 36.0,
+          "chip": "Apple M4 Max",
+          "hardware_model": "Mac16,5"
+        },
+        "ollama_version": {
+          "version": "0.32.5"
+        },
+        "requested_models": [
+          "llama3.1:8b"
+        ],
+        "matched_models": [
+          {
+            "name": "llama3.1:8b",
+            "model": "llama3.1:8b",
+            "modified_at": "2026-08-07T12:04:57.603918232+02:00",
+            "size": 4920753328,
+            "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "llama",
+              "families": [
+                "llama"
+              ],
+              "parameter_size": "8.0B",
+              "quantization_level": "Q4_K_M",
+              "context_length": 131072,
+              "embedding_length": 4096
+            },
+            "capabilities": [
+              "completion",
+              "tools"
+            ]
+          }
+        ],
+        "missing_models": []
+      }
+    },
+    {
+      "path": "results/smoke/mistral_nemo_alpha8_environment.json",
+      "sha256": "900cf9a1be7548d075c09044911a676e127b1c485f993f2a7397f47568616fde",
+      "metadata": {
+        "captured_utc": "2026-08-07T18:35:23.741819+00:00",
+        "code_version": "6.0.0-alpha8",
+        "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+        "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+        "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "dependency_versions": {
+          "openai": "2.53.0",
+          "numpy": "2.5.1",
+          "pandas": "3.0.5",
+          "matplotlib": "3.11.1",
+          "scipy": "1.18.0",
+          "jsonschema": "4.26.0"
+        },
+        "hardware": {
+          "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+          "machine": "arm64",
+          "processor": "arm",
+          "unified_memory_bytes": 38654705664,
+          "unified_memory_gib": 36.0,
+          "chip": "Apple M4 Max",
+          "hardware_model": "Mac16,5"
+        },
+        "ollama_version": {
+          "version": "0.32.5"
+        },
+        "requested_models": [
+          "mistral-nemo:12b"
+        ],
+        "matched_models": [
+          {
+            "name": "mistral-nemo:12b",
+            "model": "mistral-nemo:12b",
+            "modified_at": "2026-08-07T12:05:21.244125384+02:00",
+            "size": 7071713227,
+            "digest": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "llama",
+              "families": [
+                "llama"
+              ],
+              "parameter_size": "12.2B",
+              "quantization_level": "Q4_0",
+              "context_length": 1024000,
+              "embedding_length": 5120
+            },
+            "capabilities": [
+              "completion",
+              "tools"
+            ]
+          }
+        ],
+        "missing_models": []
+      }
+    },
+    {
+      "path": "results/smoke/phi4_alpha8_environment.json",
+      "sha256": "ab0055ba1ac50141a8c36be6cf0e65217de3cade335d4d8f7cb99bacd8346768",
+      "metadata": {
+        "captured_utc": "2026-08-07T18:44:21.292588+00:00",
+        "code_version": "6.0.0-alpha8",
+        "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+        "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+        "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "dependency_versions": {
+          "openai": "2.53.0",
+          "numpy": "2.5.1",
+          "pandas": "3.0.5",
+          "matplotlib": "3.11.1",
+          "scipy": "1.18.0",
+          "jsonschema": "4.26.0"
+        },
+        "hardware": {
+          "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+          "machine": "arm64",
+          "processor": "arm",
+          "unified_memory_bytes": 38654705664,
+          "unified_memory_gib": 36.0,
+          "chip": "Apple M4 Max",
+          "hardware_model": "Mac16,5"
+        },
+        "ollama_version": {
+          "version": "0.32.5"
+        },
+        "requested_models": [
+          "phi4:14b"
+        ],
+        "matched_models": [
+          {
+            "name": "phi4:14b",
+            "model": "phi4:14b",
+            "modified_at": "2026-08-07T12:04:12.097889921+02:00",
+            "size": 9053116391,
+            "digest": "ac896e5b8b34a1f4efa7b14d7520725140d5512484457fab45d2a4ea14c69dba",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "phi3",
+              "families": [
+                "phi3"
+              ],
+              "parameter_size": "14.7B",
+              "quantization_level": "Q4_K_M",
+              "context_length": 16384,
+              "embedding_length": 5120
+            },
+            "capabilities": [
+              "completion"
+            ]
+          }
+        ],
+        "missing_models": []
+      }
+    },
+    {
+      "path": "results/smoke/gemma3_27b_alpha8_environment.json",
+      "sha256": "c26ab7e19bd2f0a9d63a78085d2863550c0753e7df5b248ef1bb4bc63c2bfbeb",
+      "metadata": {
+        "captured_utc": "2026-08-07T18:52:34.262448+00:00",
+        "code_version": "6.0.0-alpha8",
+        "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+        "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+        "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "dependency_versions": {
+          "openai": "2.53.0",
+          "numpy": "2.5.1",
+          "pandas": "3.0.5",
+          "matplotlib": "3.11.1",
+          "scipy": "1.18.0",
+          "jsonschema": "4.26.0"
+        },
+        "hardware": {
+          "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+          "machine": "arm64",
+          "processor": "arm",
+          "unified_memory_bytes": 38654705664,
+          "unified_memory_gib": 36.0,
+          "chip": "Apple M4 Max",
+          "hardware_model": "Mac16,5"
+        },
+        "ollama_version": {
+          "version": "0.32.5"
+        },
+        "requested_models": [
+          "gemma3:27b"
+        ],
+        "matched_models": [
+          {
+            "name": "gemma3:27b",
+            "model": "gemma3:27b",
+            "modified_at": "2026-08-07T12:04:03.70090045+02:00",
+            "size": 17396936941,
+            "digest": "a418f5838eaf7fe2cfe0a3046c8384b68ba43a4435542c942f9db00a5f342203",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "gemma3",
+              "families": [
+                "gemma3"
+              ],
+              "parameter_size": "27.4B",
+              "quantization_level": "Q4_K_M"
+            },
+            "capabilities": [
+              "completion"
+            ]
+          }
+        ],
+        "missing_models": []
+      }
+    },
+    {
+      "path": "results/smoke/gemma4_26b_alpha8_environment.json",
+      "sha256": "e72896a6fc053350d7ee8c60849acdf8a124589c02d3351ea8e268f64c824896",
+      "metadata": {
+        "captured_utc": "2026-08-07T19:07:41.704555+00:00",
+        "code_version": "6.0.0-alpha8",
+        "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+        "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+        "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+        "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "dependency_versions": {
+          "openai": "2.53.0",
+          "numpy": "2.5.1",
+          "pandas": "3.0.5",
+          "matplotlib": "3.11.1",
+          "scipy": "1.18.0",
+          "jsonschema": "4.26.0"
+        },
+        "hardware": {
+          "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+          "machine": "arm64",
+          "processor": "arm",
+          "unified_memory_bytes": 38654705664,
+          "unified_memory_gib": 36.0,
+          "chip": "Apple M4 Max",
+          "hardware_model": "Mac16,5"
+        },
+        "ollama_version": {
+          "version": "0.32.5"
+        },
+        "requested_models": [
+          "gemma4:26b"
+        ],
+        "matched_models": [
+          {
+            "name": "gemma4:26b",
+            "model": "gemma4:26b",
+            "modified_at": "2026-08-07T12:03:52.831344948+02:00",
+            "size": 17987581215,
+            "digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "gemma4",
+              "families": [
+                "gemma4"
+              ],
+              "parameter_size": "25.8B",
+              "quantization_level": "Q4_K_M"
+            },
+            "capabilities": [
+              "completion",
+              "tools",
+              "thinking"
+            ]
+          }
+        ],
+        "missing_models": []
+      }
+    },
+    {
+      "path": "results/smoke/gpt56_sol_alpha8_environment.json",
+      "sha256": "981df269d23ec034aa70c2ef4b9efcc6e776bd2fecb9d417c4a5df711567a93f",
+      "metadata": {
+        "captured_at_utc": "2026-08-07T19:15:56.664635+00:00",
+        "code_version": "6.0.0-alpha8",
+        "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
+        "analysis_protocol_sha256": "de3ffa34226063218e40a73ad0491adb9f77343a49d8892cf59b2c3a27607809",
+        "external_validation_protocol_sha256": "68f701c7885e9f481b17b37b980ac02b6823d2979584a57c7b4f78d877a77a82",
+        "python_version": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+        "dependency_versions": {
+          "openai": "2.53.0",
+          "numpy": "2.5.1",
+          "pandas": "3.0.5",
+          "matplotlib": "3.11.1",
+          "scipy": "1.18.0",
+          "jsonschema": "4.26.0"
+        },
+        "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+        "hardware": {
+          "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+          "machine": "arm64",
+          "processor": "arm",
+          "unified_memory_bytes": 38654705664,
+          "unified_memory_gib": 36.0,
+          "chip": "Apple M4 Max",
+          "hardware_model": "Mac16,5"
+        },
+        "openai_sdk_version": "2.53.0",
+        "api_key_env_name": "OPENAI_API_KEY",
+        "models": [
+          {
+            "id": "gpt-5.6-sol",
+            "created": 1782228018,
+            "object": "model",
+            "owned_by": "system"
+          }
+        ],
+        "note": "No API key or authorization header is stored in this file."
+      }
+    }
+  ],
+  "public_release_note": {
+    "sanitization": "Absolute local paths were replaced with repository-relative paths. Scientific hashes and environment metadata are unchanged.",
+    "original_private_freeze_sha256": "54a28a321e1060b5245964851436c6311058a44b0225c0d5291fc4e16db9e490"
+  }
+}

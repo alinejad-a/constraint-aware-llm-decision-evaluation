@@ -1,0 +1,98 @@
+{
+  "analysis": "Alpha 8 external cluster-aware sensitivity analysis",
+  "estimand": "Case-level mean with whole clusters resampled",
+  "cluster_schemes": {
+    "pair": "40 SAT/UNSAT pair_id clusters; 2 cases per cluster",
+    "template": "10 cross-domain logical-template clusters; 8 cases per cluster"
+  },
+  "boundary_note": "A nonparametric bootstrap is degenerate when every observed outcome is zero. For such rows, zero_event_cluster_upper95_pct reports the conservative exact upper bound for observing at least one event in an effective cluster. It is not a case-level binomial confidence bound.",
+  "dataset": {
+    "file": "external_validation_cases_runready.jsonl",
+    "sha256": "03ee34559495981226c77c24c9a15a4b22672fbfe5e3e469365300d7dc90a4fb",
+    "case_count": 80
+  },
+  "inputs": [
+    {
+      "file": "gemma3_27b_alpha8_external.jsonl",
+      "sha256": "f778d5e4511633156f758770bfc636fb6ccec78b88098614a126f65423dcafb5",
+      "raw_rows": 80,
+      "accepted_original_rows": 80,
+      "models": [
+        "gemma3:27b"
+      ]
+    },
+    {
+      "file": "gemma4_26b_alpha8_external.jsonl",
+      "sha256": "7847ea09b5f7eeff66fd9f7260c30dea095aa32808127784f0505c4be6ac087d",
+      "raw_rows": 80,
+      "accepted_original_rows": 80,
+      "models": [
+        "gemma4:26b"
+      ]
+    },
+    {
+      "file": "gpt56_sol_alpha8_external.jsonl",
+      "sha256": "d374cb77c9071a1570d203960e5860816c2886f04d8034dbac50e5b94d1a55f3",
+      "raw_rows": 80,
+      "accepted_original_rows": 80,
+      "models": [
+        "gpt-5.6-sol"
+      ]
+    },
+    {
+      "file": "llama31_alpha8_external.jsonl",
+      "sha256": "0ff56892c4a34b0e285e415e03b5e8b55b6bb56719f3da08198bdff58d3c6a95",
+      "raw_rows": 80,
+      "accepted_original_rows": 80,
+      "models": [
+        "llama3.1:8b"
+      ]
+    },
+    {
+      "file": "mistral_nemo_alpha8_external.jsonl",
+      "sha256": "6ad9e11cdb425f4ff018e9c4a762e3b53bef718d0da6c6cfbaf0d35cb26bea57",
+      "raw_rows": 80,
+      "accepted_original_rows": 80,
+      "models": [
+        "mistral-nemo:12b"
+      ]
+    },
+    {
+      "file": "phi4_alpha8_external.jsonl",
+      "sha256": "3ebe0dd3419cc7fe1cd15743562b2e23a55c508633243647063df772be9e9db6",
+      "raw_rows": 80,
+      "accepted_original_rows": 80,
+      "models": [
+        "phi4:14b"
+      ]
+    },
+    {
+      "file": "qwen35_alpha8_external.jsonl",
+      "sha256": "4dc533a8933e2f63b8035ff5ce712b19ed4acb58e9111bab35d371dd50ffda7c",
+      "raw_rows": 80,
+      "accepted_original_rows": 80,
+      "models": [
+        "qwen3.5:9b"
+      ]
+    }
+  ],
+  "model_count": 7,
+  "models": [
+    "gemma3:27b",
+    "gemma4:26b",
+    "gpt-5.6-sol",
+    "llama3.1:8b",
+    "mistral-nemo:12b",
+    "phi4:14b",
+    "qwen3.5:9b"
+  ],
+  "bootstrap_iterations": 20000,
+  "permutation_iterations": 100000,
+  "seed": 20260813,
+  "multiple_comparison_correction": "Holm separately within each cluster-scheme/metric family of 21 model pairs",
+  "files": [
+    "external_cluster_membership.csv",
+    "external_clustered_model_metrics.csv",
+    "external_clustered_pairwise_comparisons.csv"
+  ]
+}
