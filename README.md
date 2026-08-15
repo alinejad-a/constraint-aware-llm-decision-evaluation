@@ -4,6 +4,14 @@ Reproducible evaluation framework and Alpha 8 study artifacts for measuring deci
 
 This repository contains the frozen `6.0.0-alpha8` implementation, controlled and external-validation datasets, public-safe model outputs, validation reports, aggregate analyses, and article-ready tables and figures.
 
+## Scientific freeze and post-freeze metadata
+
+The scientific study used in the manuscript is frozen at tag `v6.0.0-alpha8`, commit `382526e95bd58854c9559ac65bc2c1c8e1cade19`, with frozen source-tree SHA-256 `bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641`.
+
+Commits after that frozen tag modify citation or documentation metadata only. They do not change the experimental code, datasets, prompts, model outputs, validation records, analyses, or frozen scientific identifiers.
+
+For exact reproduction of the manuscript study, use tag `v6.0.0-alpha8`.
+
 ## Study design
 
 - Controlled benchmark: 240 base cases, balanced across SAT/UNSAT status, domain, complexity, answer label, and valid-choice count.
@@ -101,6 +109,22 @@ python scripts/analyze_results.py \
 ```
 
 The combined aggregate folders contain the complete analysis CSV set and input-hash manifests. Per-model intermediate analysis directories are intentionally excluded from the public release.
+
+### Empty aggregate CSV placeholders
+
+The aggregate-analysis pipeline emits a standard set of CSV outputs for each analysis population. When a particular analysis is not applicable to that population and therefore produces no rows, the corresponding CSV is intentionally retained as a zero-byte placeholder.
+
+In the frozen Alpha 8 package these placeholders include:
+
+- `results/aggregate_analysis/main/repeatability_summary.csv`
+- `results/aggregate_analysis/repeatability/metamorphic_summary.csv`
+- `results/aggregate_analysis/repeatability/metamorphic_family_cluster_bootstrap.csv`
+- `results/aggregate_analysis/external_case_level/dataset_baseline_summary.csv`
+- `results/aggregate_analysis/external_case_level/metamorphic_summary.csv`
+- `results/aggregate_analysis/external_case_level/metamorphic_family_cluster_bootstrap.csv`
+- `results/aggregate_analysis/external_case_level/repeatability_summary.csv`
+
+These files do not represent failed or missing analyses. Applicable results are contained in the corresponding non-empty aggregate outputs; repeatability results are reported under `results/aggregate_analysis/repeatability/`, Main metamorphic results under `results/aggregate_analysis/main/`, and dependence-aware external analyses under `results/aggregate_analysis/external_clustered/`.
 
 ## Rebuilding post-freeze analyses and article assets
 

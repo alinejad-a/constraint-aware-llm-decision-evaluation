@@ -1,10 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this benchmark or framework, please cite the associated paper."
-title: "Constraint-Aware Evaluation of Logical Hallucinations in LLM-Based Decision-Support Systems"
+message: "If you use this benchmark or framework, please cite the associated article listed in preferred-citation; cite this software release when referring to the reproducibility package."
+title: "Constraint-Aware LLM Decision Evaluation"
 type: software
 authors:
-  - family-names: Alinejad
-    given-names: Alireza
-version: 6.0.0-alpha8
-date-released: 2026-08-07
+  - family-names: "Alinejad Lashkariani"
+    given-names: "Alireza"
+version: "6.0.0-alpha8"
+date-released: "2026-08-13"
+commit: "382526e95bd58854c9559ac65bc2c1c8e1cade19"
+repository-code: "https://github.com/alinejad-a/constraint-aware-llm-decision-evaluation"
 license: MIT
+
+preferred-citation:
+  type: article
+  title: "Constraint-Aware Testing of Logical Hallucinations in LLM-Based Decision-Support Systems: A Reproducible Multi-Model Study"
+  authors:
+    - family-names: "Alinejad Lashkariani"
+      given-names: "Alireza"
+    - family-names: "Ravanmehr"
+      given-names: "Reza"
+  year: 2026
