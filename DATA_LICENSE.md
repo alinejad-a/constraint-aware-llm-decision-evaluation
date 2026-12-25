@@ -4,7 +4,7 @@ The research datasets and review artifacts released in this repository are licen
 
 https://creativecommons.org/licenses/by/4.0/
 
-Copyright (c) 2026 Alireza Alinejad.
+Copyright (c) 2026 Alireza Alinejad Lashkariani.
 
 Attribution should identify the dataset title, author, repository or archived release, and version. The preferred citation metadata is provided in `CITATION.cff`.
 
