@@ -8,7 +8,7 @@ This repository contains the frozen `6.0.0-alpha8` implementation, controlled an
 
 The scientific study used in the manuscript is frozen at tag `v6.0.0-alpha8`, commit `382526e95bd58854c9559ac65bc2c1c8e1cade19`, with frozen source-tree SHA-256 `bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641`.
 
-Commits after that frozen tag modify citation or documentation metadata only. They do not change the experimental code, datasets, prompts, model outputs, validation records, analyses, or frozen scientific identifiers.
+Commits after that frozen tag modify citation, license, or documentation metadata and regenerate the public integrity manifest only. They do not change the experimental code, datasets, prompts, model outputs, validation records, analyses, or frozen scientific identifiers.
 
 For exact reproduction of the manuscript study, use tag `v6.0.0-alpha8`.
 
@@ -171,7 +171,8 @@ The independent-review workbook was re-exported to remove Office absolute-path m
 
 ## Integrity
 
-- `PUBLIC_ARTIFACT_MANIFEST.json` records the SHA-256 and byte size of every released file except itself.
+- `PUBLIC_ARTIFACT_MANIFEST.json` records the SHA-256 and byte size of every released file except itself. On `main` it was regenerated after the post-freeze metadata commits; its hashes are computed on the files as committed, with the LF line endings enforced by `.gitattributes`, so they verify against a fresh clone.
+- The manifest stored at tag `v6.0.0-alpha8` describes the release as originally packaged. Its 48 CSV entries were hashed with CRLF line endings, so in a clone of the tag they match only after converting those files from LF to CRLF; the CSV contents are otherwise identical.
 - `PUBLIC_SANITIZATION_REPORT.json` records the privacy transformations and verification results.
 - `STUDY_FREEZE.json.sha256` identifies the public path-sanitized freeze record.
 - `data/EXTERNAL_VALIDATION_FINAL_MANIFEST.txt` identifies the final approved external-validation artifacts.
