@@ -2,12 +2,12 @@
   "package": "constraint-aware-llm-decision-evaluation",
   "version": "6.0.0-alpha8",
   "manifest_type": "public_repository",
-  "generated_utc": "2026-12-25T20:09:58.245586+00:00",
+  "generated_utc": "2026-12-25T20:18:26.296048+00:00",
   "manifest_scope": "All released files except PUBLIC_ARTIFACT_MANIFEST.json itself.",
   "hash_basis": "Committed file bytes (LF line endings as enforced by .gitattributes).",
   "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
   "file_count": 204,
-  "total_size_bytes": 175477966,
+  "total_size_bytes": 175477978,
   "files": [
     {
       "path": ".gitattributes",
@@ -51,8 +51,8 @@
     },
     {
       "path": "DATA_LICENSE.md",
-      "size_bytes": 802,
-      "sha256": "ae16671d49f6ad161813833b0a90f2472220f4f24a2c5a6ddf68b5f013983266"
+      "size_bytes": 814,
+      "sha256": "279ce5f0369ce59928a15f3616e2da3b9060725cab9a0eb5d7e6d8aaef47ee63"
     },
     {
       "path": "DESIGN_HISTORY.md",
