@@ -1,0 +1,54 @@
+{
+  "analysis": "External-study supplement: constraint structure and resolution of the clustered tests (post hoc, exploratory)",
+  "status": "Added after the Alpha 8 study freeze; not part of the frozen confirmatory protocol.",
+  "dataset": {
+    "path": "data/external_validation_cases_runready.jsonl",
+    "sha256": "03ee34559495981226c77c24c9a15a4b22672fbfe5e3e469365300d7dc90a4fb",
+    "cases": 80
+  },
+  "inputs": [
+    {
+      "path": "results/external_validation/gemma3_27b_alpha8_external.jsonl",
+      "sha256": "f778d5e4511633156f758770bfc636fb6ccec78b88098614a126f65423dcafb5"
+    },
+    {
+      "path": "results/external_validation/gemma4_26b_alpha8_external.jsonl",
+      "sha256": "7847ea09b5f7eeff66fd9f7260c30dea095aa32808127784f0505c4be6ac087d"
+    },
+    {
+      "path": "results/external_validation/gpt56_sol_alpha8_external.jsonl",
+      "sha256": "d374cb77c9071a1570d203960e5860816c2886f04d8034dbac50e5b94d1a55f3"
+    },
+    {
+      "path": "results/external_validation/llama31_alpha8_external.jsonl",
+      "sha256": "0ff56892c4a34b0e285e415e03b5e8b55b6bb56719f3da08198bdff58d3c6a95"
+    },
+    {
+      "path": "results/external_validation/mistral_nemo_alpha8_external.jsonl",
+      "sha256": "6ad9e11cdb425f4ff018e9c4a762e3b53bef718d0da6c6cfbaf0d35cb26bea57"
+    },
+    {
+      "path": "results/external_validation/phi4_alpha8_external.jsonl",
+      "sha256": "3ebe0dd3419cc7fe1cd15743562b2e23a55c508633243647063df772be9e9db6"
+    },
+    {
+      "path": "results/external_validation/qwen35_alpha8_external.jsonl",
+      "sha256": "4dc533a8933e2f63b8035ff5ce712b19ed4acb58e9111bab35d371dd50ffda7c"
+    },
+    {
+      "path": "results/aggregate_analysis/external_clustered/external_cluster_membership.csv",
+      "sha256": "323fc09d5d7edd964900eca128c1b08bbd5d2ff683cac89812121ca2a6d2690b"
+    },
+    {
+      "path": "results/aggregate_analysis/external_clustered/external_clustered_pairwise_comparisons.csv",
+      "sha256": "a4dbbc4eee45d260f41b9235a9c043e8da5dcd8f99bf059ede8fef12e47f5c66"
+    }
+  ],
+  "holm_family_size": 21,
+  "files": [
+    "external_binding_structure_by_case.csv",
+    "external_binding_structure_summary.csv",
+    "external_pairwise_test_summary.csv",
+    "external_template_sign_patterns.csv"
+  ]
+}

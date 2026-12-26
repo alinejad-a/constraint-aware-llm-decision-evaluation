@@ -8,7 +8,7 @@ This repository contains the frozen `6.0.0-alpha8` implementation, controlled an
 
 The scientific study used in the manuscript is frozen at tag `v6.0.0-alpha8`, commit `382526e95bd58854c9559ac65bc2c1c8e1cade19`, with frozen source-tree SHA-256 `bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641`.
 
-Commits after that frozen tag modify citation, license, or documentation metadata and regenerate the public integrity manifest only. They do not change the experimental code, datasets, prompts, model outputs, validation records, analyses, or frozen scientific identifiers.
+Commits after that frozen tag modify citation, license, or documentation metadata, regenerate the public integrity manifest, and add post hoc exploratory analyses and figure scripts under `paper_analysis/`, `results/aggregate_analysis/binding_constraints/`, `results/aggregate_analysis/external_supplement/`, and `figures/`. They do not change the experimental code, datasets, prompts, model outputs, validation records, frozen analyses, or frozen scientific identifiers.
 
 For exact reproduction of the manuscript study, use tag `v6.0.0-alpha8`.
 
@@ -36,7 +36,7 @@ results/
   aggregate_analysis/            Combined analyses and post-freeze sensitivity checks
 paper_analysis/                  Reproducible post-freeze analysis scripts
 tables/                          Article-ready CSV tables
-figures/                         Article-ready PDF, SVG, and PNG figure
+figures/                         Article-ready PDF, SVG, and PNG figures
 tests/                           Frozen Alpha 8 test suite
 ```
 
@@ -151,6 +151,29 @@ python paper_analysis/scripts/build_paper_assets.py \
 ```
 
 No model inference is performed by these commands.
+
+### Post hoc analyses added after the freeze
+
+These analyses are exploratory and are not part of the frozen confirmatory protocol. A stated constraint is called binding when at least one of the four displayed options violates it.
+
+```bash
+python paper_analysis/scripts/analyze_binding_constraints.py \
+  --dataset data/article_cases.jsonl \
+  --input results/main/*_main.jsonl \
+  --out results/aggregate_analysis/binding_constraints
+
+python paper_analysis/scripts/analyze_external_supplement.py \
+  --dataset data/external_validation_cases_runready.jsonl \
+  --input results/external_validation/*_external.jsonl \
+  --clustered results/aggregate_analysis/external_clustered \
+  --out results/aggregate_analysis/external_supplement
+
+python paper_analysis/scripts/build_overview_figures.py \
+  --tables tables \
+  --out figures
+```
+
+The first reports the binding and non-binding constraint structure of the controlled benchmark, outcomes by number of binding constraints and by distractor-constraint load, and constraint-type violation rates restricted to binding constraints. The second reports the constraint structure of the external cases and the resolution of the pair- and template-clustered tests. The third rebuilds the two overview figures from the article-ready tables. These scripts write CSV files with LF line endings.
 
 ## Public-release sanitization
 

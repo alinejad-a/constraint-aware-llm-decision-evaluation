@@ -35,3 +35,13 @@ This artifact supports a controlled empirical software-engineering evaluation. T
 ## External validation
 
 The controlled benchmark alone does not establish transfer to independently authored or application-derived software-engineering scenarios. `EXTERNAL_VALIDATION_PROTOCOL.md` specifies a separate 80-case validation workflow with independent review and adjudication. External-validation claims are appropriate only after that dataset is completed, audited, frozen, and executed.
+
+## Post-freeze findings
+
+The following points were identified after tag `v6.0.0-alpha8` by post hoc analyses of the frozen data. They do not change any frozen result.
+
+- In the controlled benchmark, 685 of the 1,040 stated constraints (65.9%) are violated by none of the four displayed options in their case, and 167 of the 240 cases contain exactly one binding constraint. The nominal complexity level therefore varies distractor-constraint load rather than the number of constraints that decide feasibility. See `results/aggregate_analysis/binding_constraints/`.
+- Constraint-type violation rates computed over all stated constraints mainly reflect how often each type is binding. Rates restricted to binding constraints are provided alongside the original ones.
+- The local configurations were run with schema-constrained decoding that admits only the five answer values and with thinking disabled, so they produced no intermediate reasoning. The hosted configuration used a low reasoning-effort setting and consumed reasoning tokens on part of its calls. Format validity is enforced by the decoder in all configurations and is not an independent empirical outcome.
+- The pre-execution oracle check verifies label rotation and constraint reordering. Paraphrase, numeric-format, irrelevant-context, and option-order transformations change only the prompt rendering, so their semantic equivalence rests on the fixed templates.
+- The external cases contain two to six binding constraints each. They were frozen on 9 August 2026, the day after the Main runs finished, and before any external model execution. With ten template clusters, the exact sign-flip test cannot produce a Holm-adjusted p-value below 0.041 across 21 comparisons. See `results/aggregate_analysis/external_supplement/`.

@@ -1,0 +1,5 @@
+cluster_scheme,metric,n_clusters,comparisons,holm_significant_0_05,unadjusted_p_below_0_05,bootstrap_ci95_excludes_zero,sign_flip_method,smallest_attainable_p,smallest_attainable_holm_p
+pair,accuracy,40,21,14,15,17,monte_carlo,9.99990000099999e-06,0.0002099979000209998
+pair,lh,40,21,15,18,19,monte_carlo,9.99990000099999e-06,0.0002099979000209998
+template,accuracy,10,21,4,13,15,exact,0.001953125,0.041015625
+template,lh,10,21,5,14,17,exact,0.001953125,0.041015625

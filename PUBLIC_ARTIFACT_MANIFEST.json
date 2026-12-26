@@ -2,12 +2,12 @@
   "package": "constraint-aware-llm-decision-evaluation",
   "version": "6.0.0-alpha8",
   "manifest_type": "public_repository",
-  "generated_utc": "2026-12-25T20:18:26.296048+00:00",
+  "generated_utc": "2026-12-25T20:52:58.951925+00:00",
   "manifest_scope": "All released files except PUBLIC_ARTIFACT_MANIFEST.json itself.",
   "hash_basis": "Committed file bytes (LF line endings as enforced by .gitattributes).",
   "source_tree_sha256": "bb4d1d677ab01e7909a09197249d834dafc81db2f1671f41e0efa92528b81641",
-  "file_count": 204,
-  "total_size_bytes": 175477978,
+  "file_count": 226,
+  "total_size_bytes": 176065908,
   "files": [
     {
       "path": ".gitattributes",
@@ -96,8 +96,8 @@
     },
     {
       "path": "KNOWN_LIMITATIONS.md",
-      "size_bytes": 3104,
-      "sha256": "9212e86be725b4be6e1279b00d57ebf6018cac11cd895cffecd9b90ccb826d34"
+      "size_bytes": 4895,
+      "sha256": "fad7ced21635dd3f12947584af2610462310628d86092964dfabfb3397f8d0f5"
     },
     {
       "path": "LICENSE",
@@ -111,8 +111,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 9312,
-      "sha256": "b96549bd255e756720234ec0120ee0c26b2aad13f7ebe94a2007309756fb5bd6"
+      "size_bytes": 10844,
+      "sha256": "d35edd5d432c9743dca1ef15f48d1a22e6fad3b413b0414a7a682ea4e20ec5af"
     },
     {
       "path": "STUDY_FREEZE.json",
@@ -315,9 +315,39 @@
       "sha256": "bfec9231388bb80fe3bd798e86c22b133d6a554c3026a49165749d4aadc2809b"
     },
     {
+      "path": "figures/figure_main_original_performance.pdf",
+      "size_bytes": 15989,
+      "sha256": "cba255ce5a0beb7ba1d148374ac0acdb1a1916cd77339afe3cab7289183cb378"
+    },
+    {
+      "path": "figures/figure_main_original_performance.png",
+      "size_bytes": 105238,
+      "sha256": "6d3e0a91c4f493d5b6afe46f668cc909d63e681d512d6ba4fe76872aafa61d7b"
+    },
+    {
+      "path": "figures/figure_main_original_performance.svg",
+      "size_bytes": 46974,
+      "sha256": "1094748d60e376eea292e30335f1a497bf5b1596098d5e7ee144b8e479adc51b"
+    },
+    {
+      "path": "figures/figure_metamorphic_semantic_flip_rates.pdf",
+      "size_bytes": 36261,
+      "sha256": "a35b4bf135682d191b2818edee026b70e1db48ed6bfd657671e66444b7a72680"
+    },
+    {
+      "path": "figures/figure_metamorphic_semantic_flip_rates.png",
+      "size_bytes": 228252,
+      "sha256": "7e81af56cf16820660eaed8ff340cc4662d7c8cb7ece7d8ddf53f7b702701144"
+    },
+    {
+      "path": "figures/figure_metamorphic_semantic_flip_rates.svg",
+      "size_bytes": 77904,
+      "sha256": "75d2f4ed0acd7e439fc366dc17549552429e4c42f92e54ea76034db3fa51b188"
+    },
+    {
       "path": "paper_analysis/README.md",
-      "size_bytes": 920,
-      "sha256": "92ce62d3a34b79b4ae9f8cebbcdb1ddb6285a8fb202d0d860f50bb1de3d85451"
+      "size_bytes": 1647,
+      "sha256": "954e6c6fb3db4d561d0a7991023bb2d66c4939dda0836910306dba4b964e56c0"
     },
     {
       "path": "paper_analysis/requirements-analysis.txt",
@@ -325,14 +355,29 @@
       "sha256": "632caaade257e2d1e5471cbea5a5ba7e17992aab9e4ca91af5c45a93137d4a80"
     },
     {
+      "path": "paper_analysis/scripts/analyze_binding_constraints.py",
+      "size_bytes": 15945,
+      "sha256": "6227d3527f839881a59a3bdd7cb2fc33ad5e509b382439a4a8f2a3b876225d9f"
+    },
+    {
       "path": "paper_analysis/scripts/analyze_external_clustered.py",
       "size_bytes": 17664,
       "sha256": "c9dbfc93bff1d6ea305f0ca3e5e412b130dd1d0f902bc751b401675138b3f911"
     },
     {
+      "path": "paper_analysis/scripts/analyze_external_supplement.py",
+      "size_bytes": 11357,
+      "sha256": "6d49c38a78c8dd9cf2087c3e1931b6417432a5438f2c4b362b331b86b835c4b6"
+    },
+    {
       "path": "paper_analysis/scripts/analyze_surface_baselines.py",
       "size_bytes": 17691,
       "sha256": "f332d9f28423379e037409731c6462b883a1c0134e67d4a8d4f10a01c61652e2"
+    },
+    {
+      "path": "paper_analysis/scripts/build_overview_figures.py",
+      "size_bytes": 6848,
+      "sha256": "a509abccc99082ad7ead70f0e4a950bd3eac8a5c93f088e3066eb1e1cfd04847"
     },
     {
       "path": "paper_analysis/scripts/build_paper_assets.py",
@@ -348,6 +393,46 @@
       "path": "requirements.txt",
       "size_bytes": 94,
       "sha256": "791b7e027894b96eb4bb726e4030040bdc2e2b430f4df64b2fbb2667264ef3b7"
+    },
+    {
+      "path": "results/aggregate_analysis/binding_constraints/binding_by_constraint_type.csv",
+      "size_bytes": 268,
+      "sha256": "e2717fcfedb83ae7d27970d02fd5315044b7632ae7297d1d587c2900ce0c6053"
+    },
+    {
+      "path": "results/aggregate_analysis/binding_constraints/binding_constraints_manifest.json",
+      "size_bytes": 1866,
+      "sha256": "9726e622dd6989c0184d1ada927a6e0dd76098bccc6b989e86f8d114e62f03a0"
+    },
+    {
+      "path": "results/aggregate_analysis/binding_constraints/binding_count_contrast.csv",
+      "size_bytes": 1545,
+      "sha256": "daccd4853c5e74a5f66872f2ccabfc51791efea28c0b85a76188176cce24314e"
+    },
+    {
+      "path": "results/aggregate_analysis/binding_constraints/binding_structure_by_case.csv",
+      "size_bytes": 15517,
+      "sha256": "42c8b6fcf5188d82714acc65e261ca0e33369fae22864cc2d7cd692c25554443"
+    },
+    {
+      "path": "results/aggregate_analysis/binding_constraints/binding_structure_summary.csv",
+      "size_bytes": 2887,
+      "sha256": "064730b927425434a6c43b8a98a343bdd3b935a40b838cce03283f4fcabf7d8e"
+    },
+    {
+      "path": "results/aggregate_analysis/binding_constraints/constraint_violation_binding_only.csv",
+      "size_bytes": 3319,
+      "sha256": "00bce522bb73c005a1b8fe91b97b335ea48cc591d92c6da4233bd3d81acb6e60"
+    },
+    {
+      "path": "results/aggregate_analysis/binding_constraints/outcomes_by_binding_count.csv",
+      "size_bytes": 1568,
+      "sha256": "ac318a2a0830c3fb89804c5cffb8d1a788caf025c0c550e92c78317284b0cb45"
+    },
+    {
+      "path": "results/aggregate_analysis/binding_constraints/outcomes_by_distractor_load.csv",
+      "size_bytes": 2522,
+      "sha256": "58b1df8f33eedc4775becc9c907d28b5b2dd2ed3b45f7f0c27d0fecf29bf99ef"
     },
     {
       "path": "results/aggregate_analysis/external_case_level/analysis_manifest.json",
@@ -438,6 +523,31 @@
       "path": "results/aggregate_analysis/external_clustered/external_clustered_pairwise_comparisons.csv",
       "size_bytes": 9485,
       "sha256": "a4dbbc4eee45d260f41b9235a9c043e8da5dcd8f99bf059ede8fef12e47f5c66"
+    },
+    {
+      "path": "results/aggregate_analysis/external_supplement/external_binding_structure_by_case.csv",
+      "size_bytes": 3503,
+      "sha256": "62f412696dcb7e7c8ef45bd26203b6c10c923c80f53925d2e1124a78ff7ee7c2"
+    },
+    {
+      "path": "results/aggregate_analysis/external_supplement/external_binding_structure_summary.csv",
+      "size_bytes": 596,
+      "sha256": "53d5b6aca807e689bde0bf31953921ed3661f8a017583a9dd791e3d24d5745f9"
+    },
+    {
+      "path": "results/aggregate_analysis/external_supplement/external_pairwise_test_summary.csv",
+      "size_bytes": 466,
+      "sha256": "a7bb19ab1fd433ef7ac70d229bf2b50ef4fd902d41be354cbba5f129b60b7564"
+    },
+    {
+      "path": "results/aggregate_analysis/external_supplement/external_supplement_manifest.json",
+      "size_bytes": 2246,
+      "sha256": "22f8dbed0d84647ca34856b57a9b8f34a986847572a0a8b8ea5a4984173ee942"
+    },
+    {
+      "path": "results/aggregate_analysis/external_supplement/external_template_sign_patterns.csv",
+      "size_bytes": 2809,
+      "sha256": "43d96ed8c38986ae4978f96c5b7e330c572085cd582d43738d61a7f4861516d9"
     },
     {
       "path": "results/aggregate_analysis/main/analysis_manifest.json",

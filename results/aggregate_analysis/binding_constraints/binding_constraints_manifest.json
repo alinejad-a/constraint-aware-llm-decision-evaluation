@@ -1,0 +1,50 @@
+{
+  "analysis": "Binding versus non-binding constraint structure (post hoc, exploratory)",
+  "status": "Added after the Alpha 8 study freeze; not part of the frozen confirmatory protocol.",
+  "definition": "A stated constraint is binding in a case when at least one of the four displayed options violates it.",
+  "dataset": {
+    "path": "data/article_cases.jsonl",
+    "sha256": "beef50a9ba5565c3010b8a3f34403a39e4e6c5bee4406b2a824d179f4e18d8df",
+    "cases": 240
+  },
+  "inputs": [
+    {
+      "path": "results/main/gemma3_27b_alpha8_main.jsonl",
+      "sha256": "3427d53dfc00250f4a5f3cbd2f8627dea0c0d9ecb1a5f411c8e04b76619f4803"
+    },
+    {
+      "path": "results/main/gemma4_26b_alpha8_main.jsonl",
+      "sha256": "d8c56ca29546639d1677957359879dd82835c65d64d0d2c40fb9d88776184bd9"
+    },
+    {
+      "path": "results/main/gpt56_sol_alpha8_main.jsonl",
+      "sha256": "e2f904541867904616d857ae3716684248015826d26cdb06ccdd81a0bef1f05f"
+    },
+    {
+      "path": "results/main/llama31_alpha8_main.jsonl",
+      "sha256": "c45e5977e1d090c17dafef5ad7a03ee39243a1f7266edee933dda1fe668976ba"
+    },
+    {
+      "path": "results/main/mistral_nemo_alpha8_main.jsonl",
+      "sha256": "ef34c0605e2596ed5dc5ac66b6f4918b20d49d90105363d4e49fffb8aa275f16"
+    },
+    {
+      "path": "results/main/phi4_alpha8_main.jsonl",
+      "sha256": "c01f2eee7ef7c5fbe18d330b61e6d0cd2a27f509e32f8763aea971375bf47f16"
+    },
+    {
+      "path": "results/main/qwen35_alpha8_main.jsonl",
+      "sha256": "090eb7da7f60f7198117a1418f4ff78e3f1a0af86101f138d41be9004fa45b16"
+    }
+  ],
+  "records": 18480,
+  "files": [
+    "binding_by_constraint_type.csv",
+    "binding_count_contrast.csv",
+    "binding_structure_by_case.csv",
+    "binding_structure_summary.csv",
+    "constraint_violation_binding_only.csv",
+    "outcomes_by_binding_count.csv",
+    "outcomes_by_distractor_load.csv"
+  ]
+}

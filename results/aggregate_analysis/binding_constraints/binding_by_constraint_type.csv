@@ -1,0 +1,7 @@
+constraint_type,stated,binding,binding_pct,mean_options_violating_when_binding
+BUDGET_LEQ,100,29,29.0,3.24
+EXACT_COUNT,41,35,85.37,3.4
+IF_CHOOSE_THEN_CHOOSE,429,87,20.28,1.9
+MUST_EXCLUDE,177,44,24.86,1.82
+MUST_INCLUDE,142,138,97.18,3.07
+ORDER_BEFORE,151,22,14.57,1.14
